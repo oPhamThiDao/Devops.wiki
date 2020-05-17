@@ -1,1 +1,57 @@
-dfdfdf
+## Linux và mã nguồn mở
+### 1. Sự phát triển của Linux và các hệ điều hành phổ biến
+
+* Giới thiệu về Linux:
+
+Linux là tên gọi của một hệ điều hành máy tính và cũng là tên hạt nhân của hệ điều hành. 
+
+Phiên bản Linux đầu tiên do Linus Torvalds viết vào năm 1991, lúc ông vẫn còn là sinh viên của Đại học Helsinkin tại Phần Lan và rồi phiên bản Linux 1.0 ra đời vào năm 1994.
+
+Một cách chính xác, thuật ngữ `Linux` được sử dụng để chỉ `Linux Kernel` và nó cũng là cái đầu tiền Linus tạo ra. Thực tế thì đó là tập hợp một số lượng lớn các phần mềm như máy chủ web, các ngôn ngữ lập trình, các hệ quản trị cơ sở dữ liệu, các môi trường desktop như GNOME và KDE và ứng dụng thích hợp cho công việc văn phòng như OpenOffice, LibreOffice.
+
+* Mã nguồn mở:
+
+Ý tưởng rằng Linux là mã nguồn mở có ý nghĩa rằng mã nguồn của hạt nhân và các chương trình là có sẵn miễn phí cho bất kỳ ai tải về, sửa đổi và phân phối lại.
+
+Free Software Foundation (FSF) được tạo lên với ý tưởng này đã khiến cho Linux trở lên phổ biến ngay trong những ngày đầu.
+
+Ví dụ về điều này: Unix, Window và Hệ điều hành lớn khác được phát triển nội bộ, mã nguồn và tài liệu rất kín đối với thế giới bên ngoài. Bạn không thể sửa đổi nó hoặc phân phối lại. Với Linux là mã nguồn mở, phát triển mở, mã nguồn có thể thay đổi và phân phối lại.
+
+* Phân phối:
+
+  * Linux có một số bản phát hành Linux `flavors` - có các công cụ, ứng dựng khác nhau được biết đến như các bản phân phối.
+
+	+ Linux Kernel: Một Linux Kernel là cốt lõi của mọi hệ điều hành Linux.
+
+    + Core Unix Tools: Bộ công cụ GNU, X-Windows GUI, các công cụ khác để quản lý tài nguyên hệ thống và ổ đĩa quan trọng.
+
+    + Phần mềm bổ sung (Supplemental Software): Các bản phân phối thông thường đã thêm vào phần mềm cho môi trường máy tính để bàn, công cụ năng suất.
+
+	+ Các tập lệnh khởi động (Startup Scripts): Các bản phân phối Linux truyền thống sử dụng các tập lệnh khởi động để bắt đầu các chức năng hệ điều hành chính. Điều này được chủ yếu thay thế bởi các dịch vụ hệ thống.
+
+	+ Trình cài đặt (Installers): Trình quản lý gói và tiện ích được sử dụng để cài đặt phần mềm.
+	
+  * Một vài bản phân phối Linux phổ biến:
+  	*  Centos
+    * Debian
+    * Fedora
+    * Gentoo
+    * OpenSuse
+    * Red Hat
+    * Slackware
+    * SUSE
+    * Ubuntu
+    * Arch
+	* Mint
+  * Những hệ thống nhungs:
+  	* Android
+    * Raspberry Pie
+    * Cable boxes
+    * smart TV’s
+    * smart phones
+
+### 2. Các ứng dụng nguồn mở chính.
+
+
+
+
