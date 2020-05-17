@@ -49,9 +49,35 @@ Ví dụ về điều này: Unix, Window và Hệ điều hành lớn khác đư
     * Cable boxes
     * smart TV’s
     * smart phones
-
 ### 2. Các ứng dụng nguồn mở chính.
-
+* Các ứng dụng Desktop:
+	* 	OpenOffice.org
+	* 	Libpre Office
+	* 	Audacity
+	* 	ImageMagick
+	* 	Blender
+	* 	Thunderbird
+	* 	Firefox
+	* 	GIMP
+	* 	X Windows GUI môi trường desktop: KDE, GNOME, LXDE, Unity, XFCE.
+* Các ứng dụng server:
+	*  	Apache HTTPD - Phần mềm web được sử dụng phổ biến và rộng rãi nhất hiện nay.
+	*  	NGINX - Được web server sử dụng rộng rãi với tính năng cân bằng tải tích hợp.
+	*  	MySQL - Được database server mã nguồn mở sử dụng rộng rãi.
+	*  	NFS
+	*  	Samba
+ * Các cổng TCP chung:
+ 	|Port| Service | các ứng dụng server |
+    |--|--|--|
+    |22|SSH| OpenSSH |
+    |23|Telnet|TelnetD|
+    |25|SMTP| Postfix, Sendmail |
+    |53|DNS| Bind |
+    |67| BOOTP, DHCP| dnsmasq, dhcpd |
+    |80| HTTP |Apache, NGINX|
+    |443|HTTPS|Apache, NGINX|
+* Các ứng dụng Mobile
+* 
 
 
 
