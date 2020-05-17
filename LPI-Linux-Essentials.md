@@ -66,7 +66,7 @@ Ví dụ về điều này: Unix, Window và Hệ điều hành lớn khác đư
 	*  	MySQL - Được database server mã nguồn mở sử dụng rộng rãi.
 	*  	NFS
 	*  	Samba
- * Các cổng TCP chung:
+ * Các cổng TCP phổ biến:
  	|Port| Service | các ứng dụng server |
     |--|--|--|
     |22|SSH| OpenSSH |
