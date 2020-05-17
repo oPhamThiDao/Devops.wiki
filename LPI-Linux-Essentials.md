@@ -66,7 +66,7 @@ Ví dụ về điều này: Unix, Window và Hệ điều hành lớn khác đư
 	*  	MySQL - Được database server mã nguồn mở sử dụng rộng rãi.
 	*  	NFS
 	*  	Samba
- * Các cổng TCP phổ biến:
+ * Các cổng TCP chung:
  	|Port| Service | các ứng dụng server |
     |--|--|--|
     |22|SSH| OpenSSH |
@@ -76,8 +76,10 @@ Ví dụ về điều này: Unix, Window và Hệ điều hành lớn khác đư
     |67| BOOTP, DHCP| dnsmasq, dhcpd |
     |80| HTTP |Apache, NGINX|
     |443|HTTPS|Apache, NGINX|
-* Các ứng dụng Mobile
-* 
-
-
-
+* Các ứng dụng Mobile: ví dụ tuyệt vời là các ứng dụng chạy trên Android (nhúng Linux) chạy trên các trò chơi di động.
+	* Đây có thể là các ứng dụng thời tiết, thể dục, ...
+	* Các ứng dụng di động này thường được cài đặt và quản lý thông qua các cửa hàng.
+* Các ngôn ngữ phát triển:
+	* Cathedral Model
+	* Bazaar Mode
+	* 
