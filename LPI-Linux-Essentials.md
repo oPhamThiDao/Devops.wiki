@@ -81,5 +81,27 @@ Ví dụ về điều này: Unix, Window và Hệ điều hành lớn khác đư
 	* Các ứng dụng di động này thường được cài đặt và quản lý thông qua các cửa hàng.
 * Các ngôn ngữ phát triển:
 	* Cathedral Model
+		* Đây là một phương pháp tổ chức phát triển
+		* Mỗi một lập trình viên được chỉ định một phần của dự án.
+		* Mã nguồn bị đóng trong quá trình phát triển và sau đó được phát hành công khai.
 	* Bazaar Mode
-	* 
+		* Đây là hình thức phát triển ít tổ chức.
+		* Ý tưởng sử dụng nhiều nhà phát triền với sự cởi mở với hy vọng sẽ mang lại kết quả tốt hơn cho dự án.
+		* Đây là mot hình Linus Tovalds được sử dụng ngay khi bắt đầu bắt tay phát triền Linux Kernel.
+	* Các ngồn ngữ phổ biến:
+		* C
+		* Java
+		* Perl
+		* Python
+		* PHP
+* Các loại ngôn ngữ:
+	* Compiled Languages: 
+		* Để biên dịch hoặc (chuyển đổi) một chương trình được viết từ mã nguồn sang mã máy được gọi là nhị phân (binary).
+	* Interpreted Languages:
+		*  Được viết theo kiểu ngôn ngữ của con người.
+		*  Mã Line-B-Line là một dòng tại 1 thời điểm và không phải từ ứng dụng được biên dịch hoàn chỉnh. 
+	*  Assembly Language:
+		*  Mã cấp độ rất thấp như nhị phân (1 và 0)
+*  Công cụ quản lý package và kho lưu truwx:
+	*  Sử dụng công tự visual và công cụ dòng lệnh.
+	*  dpkg, apt-get, rpm, yum.
