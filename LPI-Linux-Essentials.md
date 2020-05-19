@@ -119,3 +119,11 @@ Ví dụ về điều này: Unix, Window và Hệ điều hành lớn khác đư
      	Một dòng lệnh Linux hay shell, đúng hơn nó là một chương trình giống như bất kì chương trình nào khác, đều phải khởi chạy theo một cách nào đó. Có ba phương thức thường được sử dụng cho việc này: Khởi động shell trong cửa sổ GUI được gọi là terminal -> Đăng nhập vào bảng điều khiển text-mode -> Đăng nhập vào máy tính từ xa bằng giao thức đăng nhập ở chế độ text-mode như telnet hoặc SSH. Shell mặc định trong hầu hết các bản phân phối Linux là Bourne-Again Shell (Bash) hoặc tên gọi cũ hơn là Bourne shell.
         
      * Các ngành sử dụng Linux: Điện toán đám mây và  Ảo hóa (virtualization).
+## Finding Your Way on a Linux System
+### 1. Các dòng lệnh cơ bản.
+
+* Shells:
+* Chuyển đổi giữa các Shell:
+* Cú pháp dòng lệnh:
+* Các file cấu hình của Shell:
+* Globbing
