@@ -102,6 +102,20 @@ Ví dụ về điều này: Unix, Window và Hệ điều hành lớn khác đư
 		*  Mã Line-B-Line là một dòng tại 1 thời điểm và không phải từ ứng dụng được biên dịch hoàn chỉnh. 
 	*  Assembly Language:
 		*  Mã cấp độ rất thấp như nhị phân (1 và 0)
-*  Công cụ quản lý package và kho lưu truwx:
+*  Công cụ quản lý package và kho lưu trữ:
 	*  Sử dụng công tự visual và công cụ dòng lệnh.
 	*  dpkg, apt-get, rpm, yum.
+### 3. Các kỹ năng ICT và cách làm việc với Linux.
+* Kỹ năng Desktop:
+	* Mở chương trình - bạn có thể mở chương trình bằng các phương pháp/vị trí sau:
+		* Desktop Menus
+        * Desktop Icons
+        * Panels
+        * Context Menus
+        * Searching for Programs
+        * Terminals
+     * Sử dụng dòng lệnh:
+     
+     	Một dòng lệnh Linux hay shell, đúng hơn nó là một chương trình giống như bất kì chương trình nào khác, đều phải khởi chạy theo một cách nào đó. Có ba phương thức thường được sử dụng cho việc này: Khởi động shell trong cửa sổ GUI được gọi là terminal -> Đăng nhập vào bảng điều khiển text-mode -> Đăng nhập vào máy tính từ xa bằng giao thức đăng nhập ở chế độ text-mode như telnet hoặc SSH. Shell mặc định trong hầu hết các bản phân phối Linux là Bourne-Again Shell (Bash) hoặc tên gọi cũ hơn là Bourne shell.
+        
+     * Các ngành sử dụng Linux: Điện toán đám mây và  Ảo hóa (virtualization).
