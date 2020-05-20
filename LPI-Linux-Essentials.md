@@ -144,7 +144,32 @@ Ví dụ về điều này: Unix, Window và Hệ điều hành lớn khác đư
     	*  `echo $PATH`
     	*  env - cũng hiển thị biến môi trường của hệ thống.
     *  Các lệnh cơ bản:
-    	*  
+    	|Lệnh| chức năng |
+		|---|---|
+        |halt|Nó sẽ giúp bạn tắt hệ điều hành, nhưng điều quan trọng chỉ có root mới làm chạy được lệnh này|
+        |reboot|Nó cũng sẽ giúp tắt hệ điều hành tuy nhiên cũng sẽ re-starts lại OS và cũng chỉ OS mới chạy được|
+        |init 0| Tắt OS chỉ root mới có thể làm điều này |
+        |init 6|Tắt OS và sau đó khởi động lại và chỉ có root mới chạy được|
+        |shutdown|Có thể tắt máy hoặc khởi động lại tùy theo lựa chọn|
+        |exit|Điều này sẽ chấm dứt quá trình chạy hiện tại|
+        |su|người dùng thay thế hoặc super user. Bạn có thể chuyển đổi người dùng hiện tại sang một tài khoản khác|
+        |echo|lặp lại một dòng văn bản đến màn hình|
+        |top|Được dùng để hiển thị danh sách tất cả ứng dụng và tiến trình đang chạy trong hệ thống hiện tại|
+        |which|Hiển thị đường dẫn đầy đủ|
+        |whoami|Hiển thị username hiện tại đang đăng nhập|
+        |netstat|Hiển thị trạng thái của network và các đối tác hiện tại của nó|
+        |route|Được sử dụng để xem và thao tác bảng định tuyến hệ thống|
+        |ifconfig|Quản lý card mạng - hiển thị và sửa đổi cấu hình cài đặt NIC = chỉ có root mới chạy được lệnh này.|
+        |ip addr|Xem cài đặt NIC|
+        
 * Các file cấu hình của Shell:
-* 
-* Globbing
+	* /etc/bashrc Non-Login Shell system-wide functions and aliases
+	* ~/.bashrc Non-Login Shell user-specific functions and alias
+	* /etc/profile Login Shell system-wide shell env config param
+	* ~/.bash_profile Login Shell user-specific shell preferences
+	* ~/.bash_login Login Shell user-specific shell preferences
+	* ~/.profile Login Shell user-specific shell preferences
+	* ~/.bash_logout Login Shell user-specific shell preferences
+### 2. Các tài liệu tham khảo
+* http://viet.jnlp.org/nhap-mon-linux/shell-manh-nhat-zsh
+* https://www.shellscript.sh/
