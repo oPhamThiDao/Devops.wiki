@@ -128,13 +128,23 @@ Ví dụ về điều này: Unix, Window và Hệ điều hành lớn khác đư
       |Loại| Mô tả |
       |---|---|
       |sh| Shell Bourne do Steven Bourne viết, đó là Shell nguyên thủy có mặt trên hầu hết các hệ thống Unix/Linux. Nó rất hữu dụng cho việc lập trình Shell nhưng nó không xử lý tương tác người dùng như các Shell khác.|
-      |bash|Bourne Again Shell - đây là phần mở rộng của sh, nó kế thừa những gì sh đã có và phá hủy những gì sh chưa có ... Nó có giao diện lập trình rất mạnh và linh hoạt ... Cùng với giao diện lập trình rất mạnh và |
+      |bash|Bourne Again Shell - đây là phần mở rộng của sh, nó kế thừa những gì sh đã có và phá hủy những gì sh chưa có ... Nó có giao diện lập trình rất mạnh và linh hoạt ... Cùng với giao diện dễ dùng. Đây là shell được cài đặt mặc định trên các hệ thống Linux|
       |csh| C Shell là một phần cải tiến của Unix, có tính năng kết hợp để sử dụng tương tác chẳng hạn như bí danh và lịch sử. Cú pháp và cách sử dụng nó rất giống với ngôn ngữ lập trình C|
-      |tsch||
-      |zsh|Z Shell là một phiên bản cải tiến của bash shell|
+      |zsh|Z Shell - đây là shell được đánh giá mạnh nhất trong thời gian gần đây. Hỗ trợ rất nhiều những tính năng cực mạnh, nhưng việc cài đặt lại rất đơn giản.|
       |ksh| Korn Shell là một superset của Bourne Shell, có các tính năng tương đương với tính năng trong C Shell nhưng nhanh hơn C Shell. |
     
 * Chuyển đổi giữa các Shell:
+	* `Ctrl-Alt F1` `Ctrl-Alt F6` - trở lại môi trường GUI bằng `Ctrl-Alt-F7`
 * Cú pháp dòng lệnh:
+	* `ls -a` - hiển thị tất cả các tệp bao gồm cả tệp ẩn.
+    * `ls -d`- sẽ chỉ liệt kê các thư mục.
+    * `ls -l` - liệt kê dài các tệp và thư mục cùng với chuỗi quyền. chủ sở hữu, nhóm, kích thước thậm chí ngày tạo.
+    * `la -R` - Hiển thị một nội dung thư mục recursively.
+    * Hiển thị biến môi trường:
+    	*  `echo $PATH`
+    	*  env - cũng hiển thị biến môi trường của hệ thống.
+    *  Các lệnh cơ bản:
+    	*  
 * Các file cấu hình của Shell:
+* 
 * Globbing
