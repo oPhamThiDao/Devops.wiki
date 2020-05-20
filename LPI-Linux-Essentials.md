@@ -120,14 +120,15 @@ Ví dụ về điều này: Unix, Window và Hệ điều hành lớn khác đư
         
      * Các ngành sử dụng Linux: Điện toán đám mây và  Ảo hóa (virtualization).
 ## Finding Your Way on a Linux System
-
+### 1. Các kiến thức cơ bản về dòng lệnh:
 * Shells:
 	* Shell là một chương trình cung cấp giao diện giao tiếp giữa người dùng và hệ điều hành (OS). Shell chấp nhận các lệnh có thể đọc được từ người dùng và chuyển đổi chúng thành thứ mà Kernel có thể hiểu được. Hệ điều hành khởi động một shell cho mỗi người dùng khi người dùng đăng nhập hoặc mở cửa sổ terminal hoặc console.
-	* Các OS Shell khả dụng trên hệ điều hành UNIX/Linux bao gồm các tính năng và prompt mặc định của Shell:
+	* Các loại Shell thông dụng:
 	
       |Loại| Mô tả |
       |---|---|
-      |bash|Bash là một trong những công cụ scripting phổ biến trong Unix. Nó được viết theo cụm Bourne Again Shell. Nó là công cụ mạnh mẽ cho mọi lập trình viên Linux và System Administrator.|
+      |sh| Shell Bourne do Steven Bourne viết, đó là Shell nguyên thủy có mặt trên hầu hết các hệ thống Unix/Linux. Nó rất hữu dụng cho việc lập trình Shell nhưng nó không xử lý tương tác người dùng như các Shell khác.|
+      |bash|Bourne Again Shell - đây là phần mở rộng của sh, nó kế thừa những gì sh đã có và phá hủy những gì sh chưa có ... Nó có giao diện lập trình rất mạnh và linh hoạt ... Cùng với giao diện lập trình rất mạnh và |
       |csh| C Shell là một phần cải tiến của Unix, có tính năng kết hợp để sử dụng tương tác chẳng hạn như bí danh và lịch sử. Cú pháp và cách sử dụng nó rất giống với ngôn ngữ lập trình C|
       |tsch||
       |zsh|Z Shell là một phiên bản cải tiến của bash shell|
