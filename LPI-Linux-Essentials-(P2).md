@@ -1,6 +1,8 @@
 ## Sức mạnh của command line
 ### 1. Lưu trữ tập tin trong thư mục user home.
 **Các tiện ích sao lưu**
+* tar
+* 
 
 ### 2. Tìm kiếm và trích xuất dữ liệu từ file.
 ### 3. Biến lệnh thành tập lệnh (turning commands into a script)
