@@ -26,6 +26,40 @@
 		*	ví dụ: `dd if=/dev/sdb of=/mnt/backdrive/drivebackup`
 
 ### 2. Tìm kiếm và trích xuất dữ liệu từ file.
+* `less` - đọc một tập tin
+* `head` và `tail`
+	* `head` - hiển thị phần đầu nội dung của một tập tin (mặc định là 10 dòng)
+		* ví dụ `head –n 3 file.txt` - Tại đây sẽ hiển thị 3 dòng đầu tiên của tệp txt
+	* `tail` - hiển thị phần cuối nội dung của một tập tin (mặc định là 10 dòng)
+		* ví dụ `tail -n 3 file.txt` - Tại đây sẽ hiển thị 3 dòng cuối cùng của tệp txt
+*  `find` - định vị tệp trên hệ thống
+	*  `find . ` - nơi chúng tôi muốn tìm, trong ví dụ này `.` là
+thư mục hiện tại hoặc / đệ quy thông qua mọi thứ trong thư mục gốc
+	* `find . -type f` - chỉ tìm kiếm các tệp, không phải thư mục, với cờ -f
+	* `find . type d` - chỉ tìm các thư mục trong thư mục hiện tại
+	* `find . –name “file*”`- tìm kiếm các file có mẫu tên `file*
+* grep
+	*  `-v` : các dòng được chọn là những dòng không khớp với bất kỳ mẫu chỉ định
+	*  `-i` bỏ 	qua trường hợp và khớp với mất kỳ single character
+	*  `[^]` Khớp với bất kỳ ký tự nào không có trong ngoặc; ví dụ: `[^ abc]` phù hợp với bất kỳ ký tự nào ngoài a, b hoặc c.
+	*  `^` Khớp vị trí bắt đầu của một dòng
+	*  `$` Khớp vị trí kết thúc của chuỗi hoặc vị trí ngay trước chuỗi kết thúc dòng mới; nó phù hợp với vị trí kết thúc của bất kỳ dòng nào
+
+	* `*` Khớp với phần tử trước 0 hoặc nhiều thời gian hơn; `ab * c` khớp b 0 hoặc nhiều lần hơn: IE ac, abc, abbbbc, abbbbbbbbbbbc.
+
+	* `+` Ghép phần tử trước 1 lần trở lên.
+* sort
+	* 	Sắp xếp nội dung forward/reverse theo ký tự alpha/số 
+* 	cut
+	* 	Được sử dụng để loại bỏ các phần từ mỗi dòng tệp
+		* `cut -c2-4 file2.txt` : hiển thị từng kết quả từ phạm vi 2-4 mỗi dòng
+		* `cut -c2,4 file2.txt` : sau đó chúng tôi nhận được cột 2 và cột 4 bằng dấu phẩy
+* wc - word count
+	* `wc file3.txt` (cung cấp số liệu thống kê về tệp)
+	* `wc -w file3.txt` (đếm từ)
+	* `wc -c file3.txt` (chỉ số lượng ký tự)
+
+
 ### 3. Biến lệnh thành tập lệnh (turning commands into a script)
 
 ## Hệ điều hành Linux
