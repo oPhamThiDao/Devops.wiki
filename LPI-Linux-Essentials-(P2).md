@@ -61,7 +61,20 @@ thư mục hiện tại hoặc / đệ quy thông qua mọi thứ trong thư m�
 
 
 ### 3. Biến lệnh thành tập lệnh (turning commands into a script)
-
+* Trình soạn thảo văn bản dòng lệnh Linux
+	* nano
+		* `nano filename` : nano theo sau là tên tệp
+		* `ctrl + k` : xóa toàn bộ dòng
+		* `ctrl + x` : để lưu
+	* vi
+		* `vi filename` – vi theo sau là tệp cần chỉnh sửa
+		* `(i)` – chế độ chèn
+		* `(esc)` - trở về chế độ lệnh
+		* `:wq!` – điề này sẽ lưu tệp của bạn và đóng trình soạn thảo văn bản
+		* `:q!` – trích dẫn không có thay đổi hoặc bất cứ điều gì được lưu
+		* `u` – hoàn tác thay đổi cuối cùng
+		* `w!` - lưu thay đổi và đóng
+		* `q!` - đóng vi
 ## Hệ điều hành Linux
 ### 1. Chọn hệ điều hành
 ### 2. Tìm hiểu về phần cứng máy tính
