@@ -151,10 +151,44 @@ Stephen với cờ -u và tùy chọn --forest hiển thị mối quan hệ cha 
 			* dmesg | grep secure
 			* dmesg | grep user
 * /lib: thư viện động
-### 4. Máy tính của bạn trên mạng
 
 ## Bảo mật và quyền cho file
 ### 1. Bảo mật cơ bản và xác định loại người dùng.
+Có rất nhiều loại người dùng trên hệ thống Linux
+* Cách đặt chủ sở hữu của một tập tin hoặc thư mục:
+	* `chown <user.group> <file/folder name>`
+	* `chown –R <user.group><file/folder name>` Các đặt đệ quy cho các thư mục con
+* Cách đặt quyền trên tệp và thư mục
+	* `chmod 777 <file/folder name>` : full quyền
+	* `chmod 775 <file/folder name>` : ful quyền cho người dùng hoặc nhóm nhưng không có quyền viết và chạy
+* Thêm -R với đệ quy:
+	* chmod –R 775 <file/folder name> áp dụng cho các thư mục con.
+	* UserGroupOther
+	* -RWX RWX RWX
+	* R = Read
+	* W = Write
+	* X = execute
+	* `-is` : là cho tập tin và `d` là cho thư mục
+* Quyền truy cập tệp bằng bit:
+	* Read 4
+	* Write 2
+	* Execute 1
+	* (cộng vào bạn sẽ được 7 do đó 777 là các quyền read, write, execute)
+	* ví duj: `chmod –R 755 /var/www/`  các thư mục sẽ có `-rwxrwxrw-x` hoặc toàn quyền ngoại trừ `Others` nhóm, trường hợp này ko có quyền ghi.
 ### 2. Tạo user và group
-### 3. Quản lý quyền và quyền sở hữu (permissions và ownership)
-### 4. Thư mục và tệp đặc biệt.
+Tạo user và group trong hệ thông Linux
+* Trong thư mục /etc/passwd bạn có passwd và tập tin shadow.
+	* /etc/passwd: Giữ tài khoản người dùng của bạn
+	* /etc/shadow: giữ mật khẩu
+* Khi bạn thêm 1 user mới, thông tin của người dùng sẽ được đặt trong /etc/passws
+* Thêm 1 user mới: `useradd user`
+	* -d sets home directory for the user (if other than default which is:
+/home/”username”) useradd –d /home/user user
+	* -m creates the home directory useradd –d/home/user –m user
+* Xóa Users: `userdel user`
+* Đặt passwd: `passwd user`
+* Thêm user tới group: `useradd –accounting user`
+* Thêm một nhóm chính cho người dùng: `-G`
+* Sửa đổi user:
+	* usermod –accounting user
+	* usermod –d/home/differntfoldername user
