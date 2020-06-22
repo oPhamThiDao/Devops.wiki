@@ -77,6 +77,25 @@ thư mục hiện tại hoặc / đệ quy thông qua mọi thứ trong thư m�
 		* `q!` - đóng vi
 ## Hệ điều hành Linux
 ### 1. Chọn hệ điều hành
+* Điểm khác biệt giữa các hệ điều hành: Window, Mac và Linux
+	* Window
+		* Sử dụng các ứng dụng độc quyền
+		* Nhu cầu về Active Direction
+		* Nhu cầu về ứng dụng back-end cụ thể là MS SQL
+	* Mac
+		* Có phần cứng và phần mềm riêng
+		* Tích hợp chặt chẽ trong hệ sinh thái riêng của nó
+		* Rất khó quản lý và khóa bảo mật trên máy Mac
+	* Linux
+		* Desktop là miễn phí và mang tính cá nhân.
+		* Cực ký linh hoạt trong phòng máy chủ
+		* Chi phí giấy phép thường miễn phí
+		* Các ứng dụng mã nguồn mở bạn có thể tùy chỉnh cho nhu cầu tổ chức
+* GUI và CLI?
+	* Tất cả các hệ điều hành đều có cả GUI và CLI
+	* Máy chủ Linux có thể chạy chỉ trên CLI và GUI không được cài đặt với chi phí tài nguyên có thể không cần thiết.
+	* OSX /MAC có UNIX dưới hood nên bạn cũng có thể quản lý thông qua CLI.
+	* Windows có thể có cả GUI và CLI. Phải sử dụng PowerShell để quản lý một số tác vụ nhất định thông qua cli.
 ### 2. Tìm hiểu về phần cứng máy tính
 Làm quen với các thành phần xây dựng máy tính để bàn và máy chủ
 * Power Suppies (nguồn điện): Chuyển dổi dòng điện xoay chiều thành dòng điện một chiều mà các thành phần PC cần.
