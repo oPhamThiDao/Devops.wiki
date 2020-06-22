@@ -78,6 +78,27 @@ thư mục hiện tại hoặc / đệ quy thông qua mọi thứ trong thư m�
 ## Hệ điều hành Linux
 ### 1. Chọn hệ điều hành
 ### 2. Tìm hiểu về phần cứng máy tính
+* SDRAM - Được sử dụng cho bộ nhớ trên PC:
+	* DDR
+	* DDR2
+	* DDR3
+* Bus PCI - thường rộng 32 bit và chạy ở tốc độ xung nhịp 33 mhz
+* PCI Express - cung cấp kết nối point-to_point nối tiếp tới xe buýt
+* Interrupts là các cảnh báo rằng CPU sử dụng mà thiết bị cần chú ý.
+* PnP - Thiết bị cắm và chạy cho phép các thiết bị được cấu hình tự động với tài nguyên hệ thông khi PC được khởi động.
+* Hard Disk (Đĩa cứng) - đĩa cứng được sử dụng để lưu trữ dữ liệu trên ổ cứng truyền thống như: Heads, Cylinders, và Sectors 
+* Ổ đĩa cứng PATA (IDE): có bộ điều khiển đĩa tích hợp vào chính ổ đĩa
+	* Sử dụng ổ đĩa Master và Slave
+	* Chỉ có thể có một ổ đĩa đóng vai trò là chủ
+* USB cho phép các thiết bị kết nối tối đa 127 thiết bị bên ngoài
+	* Thiết bị USB có thể tự cấu hình và có thể hot-swappable
+* Giao diện video được sử dụng để hiển thị cho PC
+	* Video Graphics Array (VGA)
+	* DVI và HDMI (giao diện video kỹ thuật số) HDMI cũng là kỹ thuật số nhưng cũng mang tín hiệu âm thanh không chỉ là video.
+* Linux sử dụng hai cách để tải trình điều khiển
+	* được tải dưới dạng kernel module sau khi hệ điều hành đã khởi động
+	* được biên dịch trong chính kernel thực sự
+
 ### 3. Nơi dữ liệu được lưu trữ
 ### 4. Máy tính của bạn trên mạng
 
