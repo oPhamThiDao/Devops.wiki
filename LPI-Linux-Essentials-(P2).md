@@ -78,6 +78,11 @@ thư mục hiện tại hoặc / đệ quy thông qua mọi thứ trong thư m�
 ## Hệ điều hành Linux
 ### 1. Chọn hệ điều hành
 ### 2. Tìm hiểu về phần cứng máy tính
+Làm quen với các thành phần xây dựng máy tính để bàn và máy chủ
+* Power Suppies (nguồn điện): Chuyển dổi dòng điện xoay chiều thành dòng điện một chiều mà các thành phần PC cần.
+* Motherboard (bo mạch chủ): nó giúp kết nối tất các các thiết bị của PC
+* CPU: Thực hiện  chức năng số học và logic.
+* DRAM: Nhanh nhưng không bền RAM
 * SDRAM - Được sử dụng cho bộ nhớ trên PC:
 	* DDR
 	* DDR2
