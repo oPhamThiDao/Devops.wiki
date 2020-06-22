@@ -124,6 +124,25 @@ Làm quen với các thành phần xây dựng máy tính để bàn và máy ch
 	* được biên dịch trong chính kernel thực sự
 
 ### 3. Nơi dữ liệu được lưu trữ
+Nơi lưu trữ nhiều loại thông tin khác nhau trên hệ thống Linux
+* Kernel: là cốt lõi của hệ điều hành Linux
+* Giao diện Kernel với phần cứng trên máy tính đến lớp phần mềm
+	* Sử dụng một tập hợp các quy trình với sự khởi đầu của cây quy trình được gọi là init.
+* Processes:
+	* Process ID hoặc ID: Mỗi tiến trình đơn lẻ đều có một số PID liên quan
+* top và ps 
+	* Cách sử dụng ps - ví dụ:
+		* ps sẽ trả về mức độ ưu tiên và thông tin CPU và sắp xếp nó theo số PID
+		* `ps -u Stephen –forest` - `PID TTY TIME CMD` - `19570 ? 00:00:00 sshd`
+		* Ở trên sẽ hiển thị tất cả các quy trình thuộc sở hữu của người dùng
+Stephen với cờ -u và tùy chọn --forest hiển thị mối quan hệ cha mẹ và con cái
+		* Sử dụng `ps ax | grep vim`: Ví dụ này là để tìm kiếm các quy trình với tên vim
+	* `top`: Lệnh này cùng sẽ hiển thị cho bạn các thông tin tóm tắt hệ thống về việc sử dụng CPU cũng như bộ nhớ.
+	* `free`: Bạn có thể sử dụng miễn phí để hiển thị lượng bộ nhớ trống và đã sử dụng trong hệ thống.
+* Nhật ký của hệ thống:
+	* Linux lưu trữ hầu hết các bản ghi của nó trong thư mục `/var`
+	* Nhật ký chung:
+		* `boot.log`
 ### 4. Máy tính của bạn trên mạng
 
 ## Bảo mật và quyền cho file
