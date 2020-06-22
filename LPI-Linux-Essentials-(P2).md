@@ -142,7 +142,15 @@ Stephen với cờ -u và tùy chọn --forest hiển thị mối quan hệ cha 
 * Nhật ký của hệ thống:
 	* Linux lưu trữ hầu hết các bản ghi của nó trong thư mục `/var`
 	* Nhật ký chung:
-		* `boot.log`
+		* `boot.log`: ghi nhật ký các dịch vụ được khởi động muộn trong quá trình khởi động, chẳng hạn như tập lệnh khởi động và SysV
+		* `cron`: các tiến trình được chạy đều đặn qua cron deamon-cron là một dịch vụ lập lịch trình Linux mà bạn có thể sử dụng để lên lịch và khởi động các tập lệnh.
+		* messages hoặc syslog file: đây là các tệp nhật ký mục đích chung có chứa các tin nhắn từ nhiều trình nền linux daemons không có các tệp nhật ký riêng
+	* Kernel Ring Buffer (Bộ đệm hạt nhân):
+		* Đây giống như một tệp nhật ký tuy nhiên điều này được lưu trữ trong bộ nhớ chứ không phải đĩa. Chúng ta có thể xem bộ đệm vòng kernel bằng công cụ dmesg và grep:
+			* dmesg | grep console
+			* dmesg | grep secure
+			* dmesg | grep user
+* /lib: thư viện động
 ### 4. Máy tính của bạn trên mạng
 
 ## Bảo mật và quyền cho file
