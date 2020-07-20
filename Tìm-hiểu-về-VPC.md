@@ -16,6 +16,8 @@ Virtual Private Cloud là một trong những thành phần quan trọng của h
 ## Amazon VPC là gì?
 Amazon Virtual Private Cloud (Amazon VPC) cho phép bạn cung cấp một phần AWS Cloud bị cô lập một cách hợp lý, nơi bạn có thể khởi chạy các tài nguyên AWS trong một mạng ảo do bạn xác định. Bạn có toàn quyền kiểm soát môi trường mạng ảo của mình, bao gồm lựa chọn dải địa chỉ IP, tạo các mạng con, cấu hình các bảng định tuyến và cổng kết nối mạng. Bạn có thể sử dụng cả IPv4 và IPv6 trên VPC để truy cập tài nguyên và ứng dụng một cách bảo mật và dễ dàng.
 
+![800px-Virtual_Private_Cloud_(VPC) svg](https://user-images.githubusercontent.com/15027306/87969742-e9b0eb80-caec-11ea-9e22-dd77254d54d7.png)
+
 Bạn có thể dễ dàng tùy chỉnh cấu hình mạng của Amazon VPC. 
 
 Ví dụ: Bạn có thể tạo một mạng con công khai cho các máy chủ web có quyền truy cập internet. Bạn cũng có thể đặt các hệ thống backend, như máy chủ ứng dụng hoặc cơ sở dữ liệu, trong mạng con riêng tư không có quyền truy cập internet. Bạn có thể sử dụng nhiều lớp bảo mật, bao gồm các nhóm bảo mật và danh sách kiểm soát truy cập mạng, để giúp kiểm soát quyền truy cập vào các phiên bản Amazon EC2 trong mỗi mạng con.
@@ -23,6 +25,8 @@ Ví dụ: Bạn có thể tạo một mạng con công khai cho các máy chủ 
 Ngoài ra, bạn có thể tạo kết nối Mạng riêng ảo phần cứng (VPN) giữa trung tâm dữ liệu của doanh nghiệp và VPC của bạn đồng thời tận dụng AWS Cloud như một phần mở rộng trong trung tâm dữ liệu doanh nghiệp của mình.
 
 ### Lợi ích
+
+![subnets-diagram](https://user-images.githubusercontent.com/15027306/87969941-37c5ef00-caed-11ea-859c-9ec8a37c3362.png)
 
 #### Bảo mật
 
@@ -36,6 +40,9 @@ Tạo VPC nhanh chóng và dễ dàng sử dụng Bảng điều khiển quản 
 Kiểm soát môi trường mạng ảo của bạn, bao gồm lựa chọn dải địa chỉ IP, tạo các mạng con, cấu hình các bảng định tuyến và cổng kết nối mạng. Tùy chỉnh cấu hình mạng, chẳng hạn như tạo một mạng con công khai cho máy chủ web có quyền truy cập vào Internet và đưa các hệ thống backend như máy chủ ứng dụng hoặc cơ sở dữ liệu vào mạng con riêng tư không có quyền truy cập Internet.
 
 ### Tính năng
+
+![virtual-private-gateway-diagram](https://user-images.githubusercontent.com/15027306/87969931-34cafe80-caed-11ea-8178-ac072e400388.png)
+
 Có nhiều lựa chọn kết nối cho Amazon VPC của bạn. Bạn có thể kết nối VPC với Internet, trung tâm dữ liệu hoặc các VPC khác dựa trên tài nguyên AWS mà bạn muốn tiết lộ công khai và tài nguyên bạn muốn giữ bí mật.
 
 * Kết nối trực tiếp với Internet (mạng con công khai) – Bạn có thể khởi chạy các phiên bản trong một mạng con có thể truy cập công khai, nơi các phiên bản đó gửi và nhận lưu lượng truy cập từ Internet.
@@ -54,6 +61,9 @@ Có nhiều lựa chọn kết nối cho Amazon VPC của bạn. Bạn có thể
 
 
 ### Các thành phần cốt lõi của VPC
+
+![vpc-endpoint](https://user-images.githubusercontent.com/15027306/87969913-2ed51d80-caed-11ea-84aa-8da1e800440b.png)
+
 * Subnet: là một dải địa chỉ IP trong VPC của bạn. Bạn có thể khởi tạo tài nguyên AWS với một Subnet chỉ định. Ví dụ sử dụng public subnet để các dịch vụ của bạn truy cập được Internet, còn thì sử dụng Private Subnet để các dịch vụ của bạn trong lớp mạng nội bộ bảo mật không truy cập Internet.
 * Internet Gateway: Internet Gateway cho phép bạn tạo một subnet public có route kết nối ra Internet public. Tất cả Instance sẽ kết nối Internet public qua Gateway này.
 * Security Group: là lớp bảo mật đầu tiên dành cho các Instance, hoạt động như một  ảo firewall và bạn sẽ phải định nghĩa rule firewall trước khi traffic ra vào Instance.
