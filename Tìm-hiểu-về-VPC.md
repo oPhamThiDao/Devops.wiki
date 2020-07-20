@@ -1,4 +1,4 @@
-## Virtual private cloud (VPC) là gì?
+## Virtual private cloud (VPC) là gì?   
 Cloud (đám mây) là những Data Center (trung tâm dữ liệu) được tạo bởi Computing Storage và được liên kết bởi một mạng lưới.
 
 Nhưng điều gì đã làm cho các Data Center thành một Cloud?
@@ -15,8 +15,6 @@ Virtual Private Cloud là một trong những thành phần quan trọng của h
 
 ## Amazon VPC là gì?
 Amazon Virtual Private Cloud (Amazon VPC) cho phép bạn cung cấp một phần AWS Cloud bị cô lập một cách hợp lý, nơi bạn có thể khởi chạy các tài nguyên AWS trong một mạng ảo do bạn xác định. Bạn có toàn quyền kiểm soát môi trường mạng ảo của mình, bao gồm lựa chọn dải địa chỉ IP, tạo các mạng con, cấu hình các bảng định tuyến và cổng kết nối mạng. Bạn có thể sử dụng cả IPv4 và IPv6 trên VPC để truy cập tài nguyên và ứng dụng một cách bảo mật và dễ dàng.
-
-
 
 Bạn có thể dễ dàng tùy chỉnh cấu hình mạng của Amazon VPC. 
 
@@ -66,8 +64,8 @@ Có nhiều lựa chọn kết nối cho Amazon VPC của bạn. Bạn có thể
 ### Chi phí sử dụng Amazon VPC
 Việc sử dụng Amazon VPC là không mất phí nhưng bạn sẽ phải trả mức giá tiêu chuẩn cho các instance và các tính năng khác của Amazon EC2 mà bạn sử dụng. Có các khoản phí khi sử dụng kết nối VPN Site-to-Site, PrivateLink, Traffic Mirroring và cổng NAT. Để biết thêm thông tin, xem các trang giá sau:
 
-* Amazon VPC Pricing 
-* Amazon EC2 Pricing
+* [Amazon VPC Pricing](https://aws.amazon.com/en/vpc/pricing/)
+* [Amazon EC2 Pricing](https://aws.amazon.com/en/ec2/pricing/)
 
 ### Tổng Kết
 
