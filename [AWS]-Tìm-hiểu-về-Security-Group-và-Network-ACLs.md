@@ -62,4 +62,15 @@ Mỗi rule của Security Group sẽ bao gồm 5 phần: ‘Type’, ‘Protocol
 
 ## Hướng dẫn tạo Security Group
 Bước 1: Ở giao diện quản lý của VPC, Chọn “Security Groups” ở menu -> bấm button “Create security group”
+![Screenshot from 2020-08-21 00-37-26](https://user-images.githubusercontent.com/15027306/90806135-cc1eae00-e346-11ea-8afa-e552c94b8e73.png)
+Bước 2: Điền đầy đủ thông tin vào các ô input
 
+– Security group name: Tên của Security Group
+– Description: Đặc tả thông tin
+– VPC: ID của VPC của bạn (Lựa chọn từ Menu xổ xuống)
+
+![Screenshot from 2020-08-21 00-44-46](https://user-images.githubusercontent.com/15027306/90807380-97135b00-e348-11ea-8423-1a8e2362f654.png)
+
+Bước 3: Bấm button [Add Rule ] để thêm rule cho Inbound và Outbound
+
+![Screenshot from 2020-08-21 00-50-18](https://user-images.githubusercontent.com/15027306/90807302-7ba85000-e348-11ea-90aa-c4a92ad3f0b6.png)
