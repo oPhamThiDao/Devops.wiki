@@ -59,3 +59,7 @@ Mỗi rule của Security Group sẽ bao gồm 5 phần: ‘Type’, ‘Protocol
 * **Source**: bạn có thể chỉ định giá trị dãy mạng subnet hoặc một địa chỉ IP cụ thể. Bạn cũng có thể chỉ định một thông tin AWS Security Group khác được đính kèm sử dụng. Còn nếu bạn muốn bất cứ IP Public Internet nào cũng có thể truy cập được thì hãy sử dụng giá trị ‘Anywhere (0.0.0.0/0)’.
 
 * **Description**: phần này dùng để note lại thông tin miêu tả rule của bạn được tạo ra cho mục đích gì.
+
+## Hướng dẫn tạo Security Group
+Bước 1: Ở giao diện quản lý của VPC, Chọn “Security Groups” ở menu -> bấm button “Create security group”
+
