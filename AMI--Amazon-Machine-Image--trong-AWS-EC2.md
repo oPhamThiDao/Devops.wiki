@@ -31,6 +31,7 @@ Bạn có thể mua AMI từ bên thứ ba, bao gồm các AMI đi kèm với h�
 
 
 ## AMI types
+
 Khi lựa chọn AMI bạn sẽ cần dựa trên các tiêu chí sau để tạo AMI phù hợp với server của mình:
 * Region (see Regions and Zones):  chia theo khu vực mà AMI cho phép sử dụng hoặc hỗ trợ sử dụng , giống region của máy chủ ảo Instance EC2.
 
@@ -43,6 +44,7 @@ Khi lựa chọn AMI bạn sẽ cần dựa trên các tiêu chí sau để tạ
 * Storage for the root device: phân chia theo nơi lưu trữ Root Device.
 
 **Launch permissions**
+
 Quyền khởi chạy được phân 3 loại sau:
 
 |Loại quyền| Mô tar|
