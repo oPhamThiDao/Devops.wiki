@@ -17,12 +17,15 @@ Sơ đồ sau sẽ tóm tắt vòng đời của AMI. Sau khi bạn tạo và đ
 Sau khi tạo 1 instance từ AMI bạn có thể kết nối tới nó. Khi đã kết nối thành công, bạn có thể sử dụng instance này giống như bất ký máy chủ khác.
 
 
-**Creating your own AMI**
 
+**Creating your own AMI**
+Bạn có thể khởi chạy instance từ AMI hiện có, tùy chỉnh instance và lưu cấu hình cập nhật này làm AMI tùy chỉnh. 
+
+Root storage device của instance xác định quy trình bạn làm theo để tạo AMI. Roo volume của một instance là một Amazon EBS volumn hoặc instance store volume.
 
 
 ## AMI types
-Khi lựa chọn AMI bạn sẽ dựa trên các tiêu chí sau:
+Khi lựa chọn AMI bạn sẽ cần dựa trên các tiêu chí sau để tạo AMI phù hợp với server của mình:
 * Region (see Regions and Zones):  chia theo khu vực mà AMI cho phép sử dụng hoặc hỗ trợ sử dụng , giống region của máy chủ ảo Instance EC2.
 
 * Operating system: chia theo hệ điều hành gồm Linux, Windows,…
