@@ -19,20 +19,34 @@ Sau khi bạn khởi tạo một instance, nó sẽ trông giống một máy ch
 
 Tài khoản AWS của bạn có giới hạn số lượng instances mà bạn có thể chạy. Để biết nhiều thông tin về giới hạn này bạn có thể tham khảo tại [How many instances can I run in Amazon EC2](https://aws.amazon.com/ec2/faqs/#how-many-instances-ec2)
 
-### Storage for instance
+### Lưu trữ (Storage)
 
 Thiết bị gốc cho instance của bạn sẽ chứa image được sử dụng để khởi động instance, see more at [Amazon EC2 root deivce volume](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/RootDeviceStorage.html)
 
 Instance của bạn có thể bao gồm khối lượng bộ nhớ cục bộ (local storage volumes), được gọi là khối lượng lưu trữ phiên bản (instance store volumes), với nó bạn có thể cấu hình tại thời điểm khởi chạy. Sau khi volumes được thêm và hợp nhất với instance của bạn, chúng sẽ sẵn sàng để bạn sử dụng. Nếu instance của bạn bị lỗi hoặc bị dừng hoặc bị chấm dứt dữ liệu trên các volumes này sẽ bị mất. Do đó những volumes này được sử dụng tốt nhất cho những dữ liệu tạp thời. Để giữ an toàn cho dữ liệu quan trọng bạn nên sử dụng chiến lược sao chép trên nhiều trường hợp hoặc lưu trữ dữ liệu liên tục của bạn trong các ổ đĩa Amazon S3 hoặc Amazon EBS.
 
-### Security best practices
+### Bảo mật (Security best practices)
 
 * Sử dụng AWS identity và Access Management (IAM) để kiểm soát quyền truy cập tới các nguồn tài nguyên AWS, bao gồm cả instance của bạn. Bạn có thể tạo người dùng và nhóm IAM và chỉ định thông tin xác thực bảo mật cho mỗi người dùng và kiểm soát quyền truy cập tới mỗi tài nguyên và dịch vụ của AWS. 
 * Hạn chế quyền truy cập bằng cách chỉ cho phép các máy chủ hoặc mạng đáng tin cậy được phép truy cập tới instance của bạn. Ví dụ: hạn chế quyền truy cập ssh bằng cách hạn chế lưu lượng đến trên cổng 22.
 * Xem lại các quy tắc nhóm bảo mật của bạn thường xuyên và chắc chắn rằng bạn áp dụng nguyên tắc ít đặt quyền nhất, chỉ mở quyền mà bạn yêu cầu. Có thể áp dụng tạo các nhóm bảo mật khác nhau để đáp ứng cho các trường hợp yêu cầu bảo mật khác nhau. 
 * Tắt thông tin đăng nhập password-based cho instances được khởi chạy từ AMI của bạn, bởi trường hợp này mật khẩu có thể được tìm thấy hoặc bị bẻ khóa và là một nguy cơ bảo mật.
 
-### Stopping and terminating instances
+### Tạm dừng và ngừng hoạt động (Stopping and terminating instances)
+
+Bạn có thể dừng hoặc kết thức một instance đang hoạt động trong bất kỳ thời gian nào.
+
+**Tạm dừng một instance**
+
+Khi một instance bị dừng, instance đó thực hiện tắt bình thường và sau đó chuyển sang trạng thái `stopped`. Tất cả các Amazon EBS của nó vẫn được đính kèm và bạn có thể có thể bắt đầu instance này một lúc sau.
+
+Bạn không bị tính phí cho việc sử dụng instance bổ sung trong khi nó đang ở trạng thái dừng. Mỗi lần chuyển đổi instance từ trạng thấy `stopped` sang trạng thái `running`, instance sẽ được tính phí nếu nó ở trạng thái `running` tối thiểu là 1 phút. Nếu instance type bị thay đổi trong khi bị `stopped`, bạn sẽ phải trả mức phí cho loại instance mới sau khi instance được bắt đầu. Tất cả việc sử dụng Amazon EBS liên quan đến instance của bạn bao gồm cả sử dụng root device được lập hóa đơn bằng giá Amazon EBS.
+
+Khi một instance ở trạng thái `stopped` bạn có thể  đinh kèm hoặc tách biệt các Amazon EBS volumes. Bạn cũng có thể tạo một AMI từ instance và có thể thay đổi nhân, RAM ổ cứng, và loại instance.
+
+**Ngừng hoạt động (Terminating an instance)**
+
+Khi một instance ngừng - kết thúc (terminated), instance đó thực hiện tắt bình thường. Volume thiết bị gốc mặc định bị xóa, nhưng bất kỳ Amazon EBS volumes được đính kèm mặc định được bảo toàn, 
 
 ## Tài liệu tham khảo
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-instances-and-amis.html
