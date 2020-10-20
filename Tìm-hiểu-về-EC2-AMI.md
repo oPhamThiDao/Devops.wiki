@@ -11,13 +11,27 @@ Instances của bạn sẽ vẫn tiếp tục chạy khi bạn dừng hoặc k�
 
 ### Instances
 
-Mỗi mội instance là một server ảo trên đám mây. Cấu hình của nó lúc khởi tạo là bảng sao của AMI mà bạn đã chỉ định khi bạn khởi chạy phiên bản.
+Mỗi một instance là một server ảo trên đám mây. Cấu hình của nó lúc khởi tạo là bảng sao của AMI mà bạn đã chỉ định khi bạn khởi chạy phiên bản.
 
-Bạn có thể khởi chạy các instances với các loại khác nhau tù một AMI duy nhất. 
+Bạn có thể khởi chạy các instances với các loại khác nhau từ một AMI duy nhất. Mỗi loại instance type cơ bản là xác định loại phần cứng cho máy chủ cho phiên bản của bạn và chúng cung cấp khả năng tính toán và bộ nhớ khác nhau. Vì vậy bạn nên chọn instance type dựa trên dụng lượng bộ nhớ và sức mạnh tính toán mà bạn cần cho ứng dụng và phần mềm mà bạn định chạy trên phiên bản đó. Các thông tin thông số kỹ thuật của instance type bạn có thể tham khảo tại [Amazon EC2 Instance Type](https://aws.amazon.com/ec2/instance-types/).
 
+Sau khi bạn khởi tạo một instance, nó sẽ trông giống một máy chủ truyền thống, bạn có thể tương tác với nó như bất kỳ máy tính nào và có toàn quyền điều khiển nó. Ví dụ: sử dụng lệnh sudo để chạy lệnh yêu cầu wuyeefn root.
+
+Tài khoản AWS của bạn có giới hạn số lượng instances mà bạn có thể chạy. Để biết nhiều thông tin về giới hạn này bạn có thể tham khảo tại [How many instances can I run in Amazon EC2](https://aws.amazon.com/ec2/faqs/#how-many-instances-ec2)
+
+### Storage for instance
+
+Thiết bị gốc cho instance của bạn sẽ chứa image được sử dụng để khởi động instance, see more at [Amazon EC2 root deivce volume](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/RootDeviceStorage.html)
+
+Instance của bạn có thể bao gồm khối lượng bộ nhớ cục bộ (local storage volumes), được gọi là khối lượng lưu trữ phiên bản (instance store volumes), với nó bạn có thể cấu hình tại thời điểm khởi chạy. Sau khi volumes được thêm và hợp nhất với instance của bạn, chúng sẽ sẵn sàng để bạn sử dụng. Nếu instance của bạn bị lỗi hoặc bị dừng hoặc bị chấm dứt dữ liệu trên các volumes này sẽ bị mất. Do đó những volumes này được sử dụng tốt nhất cho những dữ liệu tạp thời. Để giữ an toàn cho dữ liệu quan trọng bạn nên sử dụng chiến lược sao chép trên nhiều trường hợp hoặc lưu trữ dữ liệu liên tục của bạn trong các ổ đĩa Amazon S3 hoặc Amazon EBS.
+
+### Security best practices
+
+* Sử dụng 
 
 ## Tài liệu tham khảo
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-instances-and-amis.html
 
 ## Tài liệu thực hành
 https://docs.google.com/spreadsheets/d/1fkE5CqF0lZ550hhm2OxzU2vehvi2NbKlbxCU7gx5-IY/edit#gid=1840843614
+
