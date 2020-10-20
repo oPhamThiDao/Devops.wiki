@@ -44,9 +44,11 @@ Bạn không bị tính phí cho việc sử dụng instance bổ sung trong khi
 
 Khi một instance ở trạng thái `stopped` bạn có thể  đinh kèm hoặc tách biệt các Amazon EBS volumes. Bạn cũng có thể tạo một AMI từ instance và có thể thay đổi nhân, RAM ổ cứng, và loại instance.
 
-**Ngừng hoạt động (Terminating an instance)**
+**Ngừng, chấm dứt hoạt động (Terminating an instance)**
 
-Khi một instance ngừng - kết thúc (terminated), instance đó thực hiện tắt bình thường. Volume thiết bị gốc mặc định bị xóa, nhưng bất kỳ Amazon EBS volumes được đính kèm mặc định được bảo toàn, 
+Khi một instance ngừng - kết thúc (terminated), instance đó thực hiện tắt bình thường. Volume thiết bị gốc mặc định bị xóa, nhưng bất kỳ Amazon EBS volumes được đính kèm mặc định được bảo toàn, được xác định bởi thuộc tính `deleteOnTermination` của mỗi volume. Bản thân instance này cũng bị xóa, và nó sẽ không thể bắt đầu lại instance đó sau đó.
+
+Để ngăn chặn việc ngừng ngẫu nhiên, bận có thể vô hiệu hóa việc ngừng instance. Để làm được điều đó bạn cần thực hiện cài đặt thuộc tính `disableApiTermination` thành `true` cho instance để kiểm soát hành vi tắt instance. Ví dụ: tắt máy trong Window hay Linux `shutdown -h`. 
 
 ## Tài liệu tham khảo
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-instances-and-amis.html
