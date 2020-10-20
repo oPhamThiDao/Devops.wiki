@@ -4,7 +4,7 @@
 
 Amazon Machine Image là 1 template chứa cấu hình phần mềm (ví dụ: hệ điều hành, máy chủ ứng dụng và các ứng dụng). Từ một AMI bạn có thể khởi chạy 1 instance, bản thân nó là một bản sao của AMI đang chạy dưới dạng máy chủ ảo trên đám mây. Bạn cũng có thể khởi tạo nhiều instances từ một AMI, điều này được thể hiện theo hình ảnh minh họa sau:
 
-![architecture_ami_instance](https://user-images.githubusercontent.com/15027306/96579000-4f855d00-1300-11eb-9fec-b35efbc0634f.png)
+[Image]
 
 Instances của bạn sẽ vẫn tiếp tục chạy khi bạn dừng hoặc kết thúc chúng hoặc chúng bị lỗi, Nếu một instance bị lỗi bạn có thể tạo một cái mới từ AMI.
 
@@ -19,20 +19,8 @@ Sau khi bạn khởi tạo một instance, nó sẽ trông giống một máy ch
 
 Tài khoản AWS của bạn có giới hạn số lượng instances mà bạn có thể chạy. Để biết nhiều thông tin về giới hạn này bạn có thể tham khảo tại [How many instances can I run in Amazon EC2](https://aws.amazon.com/ec2/faqs/#how-many-instances-ec2)
 
-### Lưu trữ (Storage)
 
-Thiết bị gốc cho instance của bạn sẽ chứa image được sử dụng để khởi động instance, see more at [Amazon EC2 root deivce volume](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/RootDeviceStorage.html)
-
-Instance của bạn có thể bao gồm khối lượng bộ nhớ cục bộ (local storage volumes), được gọi là khối lượng lưu trữ phiên bản (instance store volumes), với nó bạn có thể cấu hình tại thời điểm khởi chạy. Sau khi volumes được thêm và hợp nhất với instance của bạn, chúng sẽ sẵn sàng để bạn sử dụng. Nếu instance của bạn bị lỗi hoặc bị dừng hoặc bị chấm dứt dữ liệu trên các volumes này sẽ bị mất. Do đó những volumes này được sử dụng tốt nhất cho những dữ liệu tạp thời. Để giữ an toàn cho dữ liệu quan trọng bạn nên sử dụng chiến lược sao chép trên nhiều trường hợp hoặc lưu trữ dữ liệu liên tục của bạn trong các ổ đĩa Amazon S3 hoặc Amazon EBS.
-
-### Bảo mật (Security best practices)
-
-* Sử dụng AWS identity và Access Management (IAM) để kiểm soát quyền truy cập tới các nguồn tài nguyên AWS, bao gồm cả instance của bạn. Bạn có thể tạo người dùng và nhóm IAM và chỉ định thông tin xác thực bảo mật cho mỗi người dùng và kiểm soát quyền truy cập tới mỗi tài nguyên và dịch vụ của AWS. 
-* Hạn chế quyền truy cập bằng cách chỉ cho phép các máy chủ hoặc mạng đáng tin cậy được phép truy cập tới instance của bạn. Ví dụ: hạn chế quyền truy cập ssh bằng cách hạn chế lưu lượng đến trên cổng 22.
-* Xem lại các quy tắc nhóm bảo mật của bạn thường xuyên và chắc chắn rằng bạn áp dụng nguyên tắc ít đặt quyền nhất, chỉ mở quyền mà bạn yêu cầu. Có thể áp dụng tạo các nhóm bảo mật khác nhau để đáp ứng cho các trường hợp yêu cầu bảo mật khác nhau. 
-* Tắt thông tin đăng nhập password-based cho instances được khởi chạy từ AMI của bạn, bởi trường hợp này mật khẩu có thể được tìm thấy hoặc bị bẻ khóa và là một nguy cơ bảo mật.
-
-### Tạm dừng và ngừng hoạt động (Stopping and terminating instances)
+#### Tạm dừng và ngừng hoạt động (Stopping and terminating instances)
 
 Bạn có thể dừng hoặc kết thức một instance đang hoạt động trong bất kỳ thời gian nào.
 
@@ -50,6 +38,7 @@ Khi một instance ngừng - kết thúc (terminated), instance đó thực hi�
 
 Để ngăn chặn việc ngừng ngẫu nhiên, bận có thể vô hiệu hóa việc ngừng instance. Để làm được điều đó bạn cần thực hiện cài đặt thuộc tính `disableApiTermination` thành `true` cho instance để kiểm soát hành vi tắt instance. Ví dụ: tắt máy trong Window hay Linux `shutdown -h`. 
 
+
 ### AMIs
 
 Amazon Web Services (AWS) xuất bản nhiều Amazon Machine Images(AMI) chứa các cấu hình phần mềm phổ biến để sử dụng công khai. Ngoài ra, các thành viên của cộng đồng nhà phát triển AWS đã xuất bản AMI tùy chỉnh của riêng họ. Bạn cũng có thể tạo AMI hoặc AMI tùy chỉnh cho riêng mình, làm như vậy cho phép bạn bắt đầu nhanh chóng và dễ dàng các phiên bản mới có mọi thứ bạn cần. Ví dụ: nếu ứng dụng của bạn là một trang web hoặc một dịch vụ web, AMI của bạn có thể bao gồm một máy chủ web, nội dung tĩnh liên quan và mã cho các trang động. Kết quả là, sau khi bạn khởi chạy một phiên bản từ AMI này, máy chủ web của bạn sẽ khởi động và ứng dụng của bạn sẵn sàng thực hiện các yêu cầu.
@@ -59,6 +48,50 @@ Tất cả AMI được phân loại là được hỗ trợ bởi Amazon EBS, c
 Mô tả của AMI cho biết loại thiết bị gốc (ebs hoặc cửa hàng instance). Điều này rất quan trọng vì có sự khác biệt đáng kể về những gì bạn có thể làm với mỗi loại AMI. Để biết thêm thông tin về những khác biệt này, hãy xem tại [Storage for the root device](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ComponentsAMIs.html#storage-for-the-root-device)
 
 Bạn có thể hủy đăng ký AMI khi bạn đã sử dụng xong. Sau khi hủy đăng ký AMI, bạn không thể sử dụng nó để khởi chạy các phiên bản mới. Các phiên bản hiện tại được khởi chạy từ AMI không bị ảnh hưởng. Do đó, nếu bạn cũng đã hoàn tất các phiên bản khởi chạy từ các AMI này, bạn nên chấm dứt chúng.
+
+
+### Các phương pháp hay áp dụng cho Amazon EC2 (Best practices for Amazon EC2)
+
+**Bảo mật (Security best practices)**
+
+* Sử dụng AWS identity và Access Management (IAM) để kiểm soát quyền truy cập tới các nguồn tài nguyên AWS, bao gồm cả instance của bạn. Bạn có thể tạo người dùng và nhóm IAM và chỉ định thông tin xác thực bảo mật cho mỗi người dùng và kiểm soát quyền truy cập tới mỗi tài nguyên và dịch vụ của AWS. 
+* Hạn chế quyền truy cập bằng cách chỉ cho phép các máy chủ hoặc mạng đáng tin cậy được phép truy cập tới instance của bạn. Ví dụ: hạn chế quyền truy cập ssh bằng cách hạn chế lưu lượng đến trên cổng 22.
+* Xem lại các quy tắc nhóm bảo mật của bạn thường xuyên và chắc chắn rằng bạn áp dụng nguyên tắc ít đặt quyền nhất, chỉ mở quyền mà bạn yêu cầu. Có thể áp dụng tạo các nhóm bảo mật khác nhau để đáp ứng cho các trường hợp yêu cầu bảo mật khác nhau. 
+* Tắt thông tin đăng nhập password-based cho instances được khởi chạy từ AMI của bạn, bởi trường hợp này mật khẩu có thể được tìm thấy hoặc bị bẻ khóa và là một nguy cơ bảo mật.
+
+**Lưu trữ (Storage)**
+
+Thiết bị gốc cho instance của bạn sẽ chứa image được sử dụng để khởi động instance, see more at [Amazon EC2 root deivce volume](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/RootDeviceStorage.html)
+
+Instance của bạn có thể bao gồm khối lượng bộ nhớ cục bộ (local storage volumes), được gọi là khối lượng lưu trữ phiên bản (instance store volumes), với nó bạn có thể cấu hình tại thời điểm khởi chạy. Sau khi volumes được thêm và hợp nhất với instance của bạn, chúng sẽ sẵn sàng để bạn sử dụng. Nếu instance của bạn bị lỗi hoặc bị dừng hoặc bị chấm dứt dữ liệu trên các volumes này sẽ bị mất. Do đó những volumes này được sử dụng tốt nhất cho những dữ liệu tạp thời. Để giữ an toàn cho dữ liệu quan trọng bạn nên sử dụng chiến lược sao chép trên nhiều trường hợp hoặc lưu trữ dữ liệu liên tục của bạn trong các ổ đĩa Amazon S3 hoặc Amazon EBS.
+
+Sử dụng kho lưu trữ phiên bản có sẵn cho phiên bản của bạn để lưu trữ dữ liệu tạm thời. Hãy nhớ rằng dữ liệu được lưu trữ trong cửa hàng phiên bản sẽ bị xóa khi bạn dừng hoặc chấm dứt phiên bản của mình. Nếu bạn sử dụng cửa hàng cá thể để lưu trữ cơ sở dữ liệu, hãy đảm bảo rằng bạn có một cụm với hệ số nhân bản đảm bảo khả năng chịu lỗi.
+
+Mã hóa EBS volumes và snapshots.
+
+**Quản lý tài nguyên**
+
+Sử dụng siêu dữ liệu phiên bản và thẻ tài nguyên tùy chỉnh để theo dõi và xác định tài nguyên AWS của bạn.
+
+Xem các giới hạn hiện tại của bạn cho Amazon EC2. Lên kế hoạch yêu cầu bất kỳ sự gia tăng giới hạn nào trước thời gian bạn cần.
+
+**Sao lưu và phục hồi**
+
+Thường xuyên sao lưu khối lượng EBS của bạn bằng cách sử dụng Amazon EBS snapshots và tạo Amazon Machine Image (AMI) từ phiên bản của bạn để lưu cấu hình làm mẫu để khởi chạy các phiên bản trong tương lai.
+
+Triển khai các thành phần quan trọng của ứng dụng của bạn trên nhiều Availability Zones và sao chép dữ liệu của bạn một cách thích hợp.
+
+Thiết kế các ứng dụng của bạn để xử lý địa chỉ IP động khi instance của bạn khởi động lại.
+
+Giám sát và phản hồi các sự kiện.
+
+Đảm bảo rằng bạn đã sẵn sàng để xử lý chuyển đổi dự phòng. Đối với giải pháp cơ bản, bạn có thể đính kèm thủ công giao diện mạng hoặc địa chỉ Elastic IP vào instance thay thế.
+
+Thường xuyên kiểm tra quá trình khôi phục các instance và Amazon EBS volume của bạn nếu chúng không thành công.
+
+**Networking**
+
+Đặt giá trị thời gian time-to-live (TTL) cho các ứng dụng của bạn thành 255, cho IPv4 và IPv6. Nếu bạn sử dụng giá trị nhỏ hơn, có nguy cơ TTL sẽ hết hạn trong khi lưu lượng ứng dụng đang chuyển, gây ra các vấn đề về khả năng tiếp cận cho các phiên bản của bạn.
 
 ## Tài liệu tham khảo
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-instances-and-amis.html
