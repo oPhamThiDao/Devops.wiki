@@ -50,6 +50,16 @@ Khi một instance ngừng - kết thúc (terminated), instance đó thực hi�
 
 Để ngăn chặn việc ngừng ngẫu nhiên, bận có thể vô hiệu hóa việc ngừng instance. Để làm được điều đó bạn cần thực hiện cài đặt thuộc tính `disableApiTermination` thành `true` cho instance để kiểm soát hành vi tắt instance. Ví dụ: tắt máy trong Window hay Linux `shutdown -h`. 
 
+### AMIs
+
+Amazon Web Services (AWS) xuất bản nhiều Amazon Machine Images(AMI) chứa các cấu hình phần mềm phổ biến để sử dụng công khai. Ngoài ra, các thành viên của cộng đồng nhà phát triển AWS đã xuất bản AMI tùy chỉnh của riêng họ. Bạn cũng có thể tạo AMI hoặc AMI tùy chỉnh cho riêng mình, làm như vậy cho phép bạn bắt đầu nhanh chóng và dễ dàng các phiên bản mới có mọi thứ bạn cần. Ví dụ: nếu ứng dụng của bạn là một trang web hoặc một dịch vụ web, AMI của bạn có thể bao gồm một máy chủ web, nội dung tĩnh liên quan và mã cho các trang động. Kết quả là, sau khi bạn khởi chạy một phiên bản từ AMI này, máy chủ web của bạn sẽ khởi động và ứng dụng của bạn sẵn sàng thực hiện các yêu cầu.
+
+Tất cả AMI được phân loại là được hỗ trợ bởi Amazon EBS, có nghĩa là thiết bị gốc cho một phiên bản được khởi chạy từ AMI là một Amazon EBS volume hoặc được hỗ trợ bởi cửa hàng instance, có nghĩa là thiết bị gốc cho một instance được khởi chạy từ AMI là một khối lượng cửa hàng mẫu được tạo từ một mẫu được lưu trữ trong Amazon S3.
+
+Mô tả của AMI cho biết loại thiết bị gốc (ebs hoặc cửa hàng instance). Điều này rất quan trọng vì có sự khác biệt đáng kể về những gì bạn có thể làm với mỗi loại AMI. Để biết thêm thông tin về những khác biệt này, hãy xem tại [Storage for the root device](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ComponentsAMIs.html#storage-for-the-root-device)
+
+Bạn có thể hủy đăng ký AMI khi bạn đã sử dụng xong. Sau khi hủy đăng ký AMI, bạn không thể sử dụng nó để khởi chạy các phiên bản mới. Các phiên bản hiện tại được khởi chạy từ AMI không bị ảnh hưởng. Do đó, nếu bạn cũng đã hoàn tất các phiên bản khởi chạy từ các AMI này, bạn nên chấm dứt chúng.
+
 ## Tài liệu tham khảo
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-instances-and-amis.html
 
