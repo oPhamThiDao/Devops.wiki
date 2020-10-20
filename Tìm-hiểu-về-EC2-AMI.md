@@ -61,37 +61,37 @@ Bạn có thể hủy đăng ký AMI khi bạn đã sử dụng xong. Sau khi h�
 
 **Lưu trữ (Storage)**
 
-Thiết bị gốc cho instance của bạn sẽ chứa image được sử dụng để khởi động instance, see more at [Amazon EC2 root deivce volume](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/RootDeviceStorage.html)
+* Thiết bị gốc cho instance của bạn sẽ chứa image được sử dụng để khởi động instance, see more at [Amazon EC2 root deivce volume](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/RootDeviceStorage.html)
 
-Instance của bạn có thể bao gồm khối lượng bộ nhớ cục bộ (local storage volumes), được gọi là khối lượng lưu trữ phiên bản (instance store volumes), với nó bạn có thể cấu hình tại thời điểm khởi chạy. Sau khi volumes được thêm và hợp nhất với instance của bạn, chúng sẽ sẵn sàng để bạn sử dụng. Nếu instance của bạn bị lỗi hoặc bị dừng hoặc bị chấm dứt dữ liệu trên các volumes này sẽ bị mất. Do đó những volumes này được sử dụng tốt nhất cho những dữ liệu tạp thời. Để giữ an toàn cho dữ liệu quan trọng bạn nên sử dụng chiến lược sao chép trên nhiều trường hợp hoặc lưu trữ dữ liệu liên tục của bạn trong các ổ đĩa Amazon S3 hoặc Amazon EBS.
+* Instance của bạn có thể bao gồm khối lượng bộ nhớ cục bộ (local storage volumes), được gọi là khối lượng lưu trữ phiên bản (instance store volumes), với nó bạn có thể cấu hình tại thời điểm khởi chạy. Sau khi volumes được thêm và hợp nhất với instance của bạn, chúng sẽ sẵn sàng để bạn sử dụng. Nếu instance của bạn bị lỗi hoặc bị dừng hoặc bị chấm dứt dữ liệu trên các volumes này sẽ bị mất. Do đó những volumes này được sử dụng tốt nhất cho những dữ liệu tạp thời. Để giữ an toàn cho dữ liệu quan trọng bạn nên sử dụng chiến lược sao chép trên nhiều trường hợp hoặc lưu trữ dữ liệu liên tục của bạn trong các ổ đĩa Amazon S3 hoặc Amazon EBS.
 
-Sử dụng kho lưu trữ phiên bản có sẵn cho phiên bản của bạn để lưu trữ dữ liệu tạm thời. Hãy nhớ rằng dữ liệu được lưu trữ trong cửa hàng phiên bản sẽ bị xóa khi bạn dừng hoặc chấm dứt phiên bản của mình. Nếu bạn sử dụng cửa hàng cá thể để lưu trữ cơ sở dữ liệu, hãy đảm bảo rằng bạn có một cụm với hệ số nhân bản đảm bảo khả năng chịu lỗi.
+* Sử dụng kho lưu trữ phiên bản có sẵn cho phiên bản của bạn để lưu trữ dữ liệu tạm thời. Hãy nhớ rằng dữ liệu được lưu trữ trong cửa hàng phiên bản sẽ bị xóa khi bạn dừng hoặc chấm dứt phiên bản của mình. Nếu bạn sử dụng cửa hàng cá thể để lưu trữ cơ sở dữ liệu, hãy đảm bảo rằng bạn có một cụm với hệ số nhân bản đảm bảo khả năng chịu lỗi.
 
-Mã hóa EBS volumes và snapshots.
+* Mã hóa EBS volumes và snapshots.
 
 **Quản lý tài nguyên**
 
-Sử dụng siêu dữ liệu phiên bản và thẻ tài nguyên tùy chỉnh để theo dõi và xác định tài nguyên AWS của bạn.
+* Sử dụng siêu dữ liệu phiên bản và thẻ tài nguyên tùy chỉnh để theo dõi và xác định tài nguyên AWS của bạn.
 
-Xem các giới hạn hiện tại của bạn cho Amazon EC2. Lên kế hoạch yêu cầu bất kỳ sự gia tăng giới hạn nào trước thời gian bạn cần.
+* Xem các giới hạn hiện tại của bạn cho Amazon EC2. Lên kế hoạch yêu cầu bất kỳ sự gia tăng giới hạn nào trước thời gian bạn cần.
 
 **Sao lưu và phục hồi**
 
-Thường xuyên sao lưu khối lượng EBS của bạn bằng cách sử dụng Amazon EBS snapshots và tạo Amazon Machine Image (AMI) từ phiên bản của bạn để lưu cấu hình làm mẫu để khởi chạy các phiên bản trong tương lai.
+* Thường xuyên sao lưu khối lượng EBS của bạn bằng cách sử dụng Amazon EBS snapshots và tạo Amazon Machine Image (AMI) từ phiên bản của bạn để lưu cấu hình làm mẫu để khởi chạy các phiên bản trong tương lai.
 
-Triển khai các thành phần quan trọng của ứng dụng của bạn trên nhiều Availability Zones và sao chép dữ liệu của bạn một cách thích hợp.
+* Triển khai các thành phần quan trọng của ứng dụng của bạn trên nhiều Availability Zones và sao chép dữ liệu của bạn một cách thích hợp.
 
-Thiết kế các ứng dụng của bạn để xử lý địa chỉ IP động khi instance của bạn khởi động lại.
+* Thiết kế các ứng dụng của bạn để xử lý địa chỉ IP động khi instance của bạn khởi động lại.
 
-Giám sát và phản hồi các sự kiện.
+* Giám sát và phản hồi các sự kiện.
 
-Đảm bảo rằng bạn đã sẵn sàng để xử lý chuyển đổi dự phòng. Đối với giải pháp cơ bản, bạn có thể đính kèm thủ công giao diện mạng hoặc địa chỉ Elastic IP vào instance thay thế.
+* Đảm bảo rằng bạn đã sẵn sàng để xử lý chuyển đổi dự phòng. Đối với giải pháp cơ bản, bạn có thể đính kèm thủ công giao diện mạng hoặc địa chỉ Elastic IP vào instance thay thế.
 
-Thường xuyên kiểm tra quá trình khôi phục các instance và Amazon EBS volume của bạn nếu chúng không thành công.
+* Thường xuyên kiểm tra quá trình khôi phục các instance và Amazon EBS volume của bạn nếu chúng không thành công.
 
 **Networking**
 
-Đặt giá trị thời gian time-to-live (TTL) cho các ứng dụng của bạn thành 255, cho IPv4 và IPv6. Nếu bạn sử dụng giá trị nhỏ hơn, có nguy cơ TTL sẽ hết hạn trong khi lưu lượng ứng dụng đang chuyển, gây ra các vấn đề về khả năng tiếp cận cho các phiên bản của bạn.
+* Đặt giá trị thời gian time-to-live (TTL) cho các ứng dụng của bạn thành 255, cho IPv4 và IPv6. Nếu bạn sử dụng giá trị nhỏ hơn, có nguy cơ TTL sẽ hết hạn trong khi lưu lượng ứng dụng đang chuyển, gây ra các vấn đề về khả năng tiếp cận cho các phiên bản của bạn.
 
 ## Tài liệu tham khảo
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-instances-and-amis.html
