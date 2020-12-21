@@ -40,6 +40,35 @@ Lớp D có các oc-tet đầu tiên với giá trị từ 224 – 239 (địa c
 **Lớp E**
 Lớp E có các oc-tet đầu tiên với giá trị từ 240-255 (địa chỉ từ 240.0.0.0 đến 254.255.255.255). Bên cạnh đó, 4 bit đầu tiên của lớp E luôn là 1111. Lớp này đặc biệt được dành riêng cho công tác nghiên cứu.
 
+![dia-chi-ip-16073991140301250465077](https://user-images.githubusercontent.com/15027306/102830554-1e1e3000-441c-11eb-850a-c3e5b8499788.jpg)
+
+# Cấu trúc một địa chỉ IP
+
+**IPv4**
+
+Giao thức Internet phiên bản 4 (Internet Protocol version 4) là phiên bản thứ tư trong quá trình phát triển của các giao thức Internet (IP). Đây là phiên bản đầu tiên của IP được sử dụng rộng rãi. IPv4 cùng với IPv6 (giao thức Internet phiên bản 6) là nòng cốt của giao tiếp internet. Hiện tại, IPv4 vẫn là giao thức được triển khai rộng rãi nhất trong bộ giao thức của lớp internet.
+
+Giao thức này được công bố bởi IETF trong phiên bản RFC 791 (tháng 9 năm 1981), thay thế cho phiên bản RFC 760 (công bố vào tháng 1 năm 1980). Giao thức này cũng được chuẩn hóa bởi bộ quốc phòng Mỹ trong phiên bản MIL-STD-1777.
+
+IPv4 là giao thức hướng dữ liệu, được sử dụng cho hệ thống chuyển mạch gói (tương tự như chuẩn mạng Ethernet). Đây là giao thức truyền dữ liêu hoạt động dựa trên nguyên tắc tốt nhất có thể, trong đó, nó không quan tâm đến thứ tự truyền gói tin cũng như không đảm bảo gói tin sẽ đến đích hay việc gây ra tình trạng lặp gói tin ở đích đến. Việc xử lý vấn đề này dành cho lớp trên của chồng giao thức TCP/IP. Tuy nhiên, IPv4 có cơ chế đảm bảo tính toàn vẹn dữ liệu thông qua sử dụng những gói kiểm tra (checksum)..
+
+IPv4 có chiều dài 32 bit để đánh địa chỉ, theo đó, số địa chỉ tối đa có thể sử dụng là 4.294.967.296 (232). Tuy nhiên, do một số được sử dụng cho các mục đích khác như: cấp cho mạng cá nhân (xấp xỉ 18 triệu địa chỉ), hoặc sử dụng làm địa chỉ quảng bá (xấp xỉ 16 triệu), nên số lượng địa chỉ thực tế có thể sử dụng cho mạng Internet công cộng bị giảm xuống. Với sự phát triển không ngừng của mạng Internet, nguy cơ thiếu hụt địa chỉ đã được dự báo, tuy nhiên, nhờ công nghệ NAT (Network Address Translation - Chuyển dịch địa chỉ mạng) tạo nên hai vùng mạng riêng biệt: Mạng riêng và Mạng công cộng, địa chỉ mạng sử dụng ở mạng riêng có thể dùng lại ở mạng công công mà không hề bị xung đột, qua đó trì hoãn được vấn đề thiếu hụt địa chỉ.
+
+32 bits địa chỉ của IP được chia thành 4 nhóm (dạng phân nhóm - dotted format), mỗi nhóm gồm 8 bits (gọi là một octet), các nhóm này phân cách nhau bởi dấu chấm. Tuy nhiên, để thuận tiện cho người sử dụng, các octet này được chuyển đổi sang giá trị thập phân, được miêu tả trong bảng sau:
+
+
+Dạng biểu diễn	Giá trị	Chuyển đổi từ biểu diễn thập phân
+Octet được biểu diễn ở dạng thập phân	192.0.2.235	N/A
+Octet ở hệ cơ số 16	0xC0.0x00.0x02.0xEB	Mỗi octet được chuyển đổi sang dạng cơ số 16
+Octet ở hệ cơ số 8	0300.0000.0002.0353	Mỗi octet được chuyển đổi sang dạng cơ số 8
+Hệ cơ số 16	0xC00002EB	Giá trị của chuỗi 32 bits được chuyển sang hệ cơ số 16
+Hệ cơ số 10	3221226219	Giá trị của chuỗi 32 bits được chuyển sang hệ cơ số 10
+Hệ cơ số 8	030000001353	Giá trị của chuỗi 32 bits được chuyển sang hệ cơ số 8
+
+IPv6
+
+IPv6 là giao thức liên mạng thế hệ mới, được thiết kế để khắc phục những hạn chế của phiên bản IPv4. IPv6 có 2128 địa chỉ, một con số lớn hơn rất nhiều so với 232  địa chỉ của IPv4
+
 
 
 
