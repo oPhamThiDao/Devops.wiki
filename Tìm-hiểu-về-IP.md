@@ -87,4 +87,17 @@ IPv6 cung cấp một số cải tiến so với IPv4. Ưu điểm của IPv6 đ
 
 ![dia-chi-IPv6](https://user-images.githubusercontent.com/15027306/102853872-c996a700-4453-11eb-9ea7-83acda350c93.png)
 
+# Các loại địa chỉ IP
 
+## IP private
+
+Địa chỉ IP private là địa chỉ IP được sử dụng cho những máy tính trong một mạng nội bộ như mạng nhà trường, công ty, tổ chức, … nó làm cho các máy tính trong mạng này kết nối được với nhau và không kết nối trực tiếp được với các máy tính bên ngoài hệ thống thông qua IP private trên máy, mà chỉ có thể kết nối với nhau thông thiết bị mạng router hoặc kỹ thuật NAT (Network Address Translation). NAT (Network Address Translation) là kỹ thuật ánh xạ một (hay nhiều) địa chỉ IP nội miền (IP private) với địa chỉ IP ngoại miền (IP public).
+
+Đặc điểm phần biệt IP private và IP public là: IP public là duy nhất, IP private có thể trùng nhau khi khác IP public. Các máy tính trong hệ thống mạng nội bộ sử dụng IP private bất kỳ và tùy chỉnh do người quản trị mạng với nguyên tắc thống nhất. Ba phạm vi của private IP là 10.0.0.0 - 10.255.255.255; 172.16.0.0 - 172.31.255.255; 192.168.0.0 - 192.168.255.255.
+
+## IP public
+
+
+
+## IP tĩnh
+## IP động
