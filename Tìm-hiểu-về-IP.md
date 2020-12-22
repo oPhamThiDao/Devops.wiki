@@ -124,3 +124,9 @@ Việc gán địa chỉ IP tự động này được thực hiện bởi máy 
 Một máy chủ DHCP được chỉ định địa chỉ IP động vì nó thường sẽ thay đổi ở các kết nối mạng trong tương lai.
 
 Phiên bản "ngược lại" của địa chỉ IP động là địa chỉ IP tĩnh (một địa chỉ được cấu hình thủ công).
+
+Lợi thế chính của việc gán địa chỉ IP động là tính linh hoạt hơn và dễ dàng trong việc thiết lập cũng như quản trị mà nó mang lại so với việc sử dụng một địa chỉ IP tĩnh.
+
+Ví dụ, một máy tính xách tay kết nối với mạng có thể được chỉ định một địa chỉ IP cụ thể và khi ngắt kết nối, địa chỉ đó sẽ được tự do sử dụng bởi một thiết bị khác kết nối sau này, ngay cả khi không phải là cùng một máy tính xách tay.
+
+Với kiểu gán địa chỉ IP này, có rất ít giới hạn về số lượng thiết bị có thể kết nối với mạng, vì những thiết bị không cần kết nối có thể ngắt kết nối và giải phóng nhóm địa chỉ có sẵn cho một thiết bị khác.
