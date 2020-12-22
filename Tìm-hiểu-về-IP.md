@@ -65,9 +65,13 @@ Hệ cơ số 16	0xC00002EB	Giá trị của chuỗi 32 bits được chuyển s
 Hệ cơ số 10	3221226219	Giá trị của chuỗi 32 bits được chuyển sang hệ cơ số 10
 Hệ cơ số 8	030000001353	Giá trị của chuỗi 32 bits được chuyển sang hệ cơ số 8
 
-IPv6
+**IPv6**
 
-IPv6 là giao thức liên mạng thế hệ mới, được thiết kế để khắc phục những hạn chế của phiên bản IPv4. IPv6 có 2128 địa chỉ, một con số lớn hơn rất nhiều so với 232  địa chỉ của IPv4
+IPv6 (Internet Protocol version 6) là phiên bản mới nhất của Giao thức Internet (IP), giao thức truyền thông cung cấp một hệ thống định vị vị trí cho các máy tính trên mạng và định tuyến lưu lượng trên Internet. IPv6 đã được IETF phát triển để giải quyết vấn đề cạn kiệt địa chỉ IPv4. IPv6 được tạo ra để thay thế IPv4.
+
+Lịch sử ra đời của IPv6: Internet Engineering Task Force (IETF) là tổ chức xác định các tiêu chuẩn giao thức Internet. Khi phát triển IPv4, IETF đã không dự đoán trước được sự phát triển quá nhanh của Internet toàn cầu cũng như những vấn đề bảo mật Internet quan trọng khác. Trong thiết kế ban đầu của IPv4, an ninh mạng không được coi trọng. Vào những năm 1980, khi IPv4 đang được phát triển, thì Internet mới đang được xây dựng dưới sự hợp tác của một số tổ chức. Đến khi IPv4 hoàn tất, cũng là lúc Internet bắt đầu bùng nổ, các mối đe dọa trên Internet trở nên phổ biến. Nếu môi trường hiện tại của các mối đe dọa trực tuyến được dự đoán ngay từ khi phát triển IPv4 thì chúng ta đã có nhiều biện pháp bảo mật hơn được kết hợp với thiết kế của nó. Nhưng điều đó đã không xảy ra. 
+
+Đầu những năm 1990, IETF đã thừa nhận rằng cần phải có một phiên bản IP mới và họ bắt đầu bằng việc soạn thảo các yêu cầu mà bản IP này cần phải có. IP Next Generation (IPng) đã được tạo ra, sau đó trở thành IPv6 (RFC 1883) như ngày nay. IPv6 là giao thức lớp mạng chuẩn thứ 2 sau IPv4, được dùng cho truyền thông máy tính thông qua Internet và các mạng máy tính khác. IPv6 cung cấp một số chức năng hấp dẫn và thực sự là bước tiếp theo trong quá trình phát triển IP. Những cải tiến này bao gồm việc tăng không gian địa chỉ, định dạng header được sắp xếp hợp lý, header có thể mở rộng và khả năng duy trì tính riêng tư, toàn vẹn của thông tin được truyền trong mạng. IPv6 sau đó được chuẩn hóa hoàn chỉnh vào cuối năm 1998 trong RFC 2460. IPv6 đã hoàn thiện những thiếu sót mà IPv4 để lại và tạo ra những cách mới để truyền thông mà IPv4 không thể hỗ trợ.
 
 
 
