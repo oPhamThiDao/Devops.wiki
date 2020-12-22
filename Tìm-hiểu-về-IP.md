@@ -107,6 +107,20 @@ Các phạm vi địa chỉ sau đây được bảo lưu bởi Internet Assigne
 * 16.0.0 đến 172.31.255.255
 * 168.0.0 đến 192.168.255.255
 
-
 ## IP tĩnh
+
+Địa chỉ IP tĩnh là địa chỉ IP được định cấu hình thủ công cho thiết bị, khác với địa chỉ được gán thông qua máy chủ DHCP. Nó được gọi là địa chỉ “tĩnh” vì nó không thay đổi. Điều này hoàn toàn trái ngược với địa chỉ IP động - địa chỉ có thể thay đổi.
+
+Router, điện thoại, máy tính bảng, máy tính để bàn, máy tính xách tay và bất kỳ thiết bị nào khác sử dụng địa chỉ IP đều có thể được cấu hình để sở hữu địa chỉ IP tĩnh. Điều này có thể được thực hiện thông qua thiết bị cung cấp địa chỉ IP (như router) hoặc bằng cách nhập thủ công địa chỉ IP vào thiết bị từ chính thiết bị đó.
+
+Những bất lợi lớn mà địa chỉ IP tĩnh mang lại so với địa chỉ động là bạn phải cấu hình các thiết bị thủ công. Các ví dụ được đưa ra ở trên liên quan đến một máy chủ web gia đình và các chương trình truy cập từ xa yêu cầu bạn không chỉ thiết lập thiết bị với địa chỉ IP, mà còn cấu hình đúng router để giao tiếp với địa chỉ cụ thể đó.
+
 ## IP động
+
+Địa chỉ IP động là địa chỉ IP được gán tự động cho từng kết nối hoặc node của mạng, như điện thoại thông minh, máy tính để bàn, máy tính bảng không dây hay bất kỳ thứ gì khác.
+
+Việc gán địa chỉ IP tự động này được thực hiện bởi máy chủ DHCP.
+
+Một máy chủ DHCP được chỉ định địa chỉ IP động vì nó thường sẽ thay đổi ở các kết nối mạng trong tương lai.
+
+Phiên bản "ngược lại" của địa chỉ IP động là địa chỉ IP tĩnh (một địa chỉ được cấu hình thủ công).
