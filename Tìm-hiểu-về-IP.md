@@ -85,5 +85,6 @@ IPv6 cung cấp một số cải tiến so với IPv4. Ưu điểm của IPv6 đ
 * Anycast: Dịch vụ dự phòng sử dụng những địa chỉ không có cấu trúc đặc biệt.
 * Tính di động: Dễ dàng hơn khi xử lý với thiết bị di động hay chuyển vùng.
 
+![dia-chi-IPv6](https://user-images.githubusercontent.com/15027306/102853872-c996a700-4453-11eb-9ea7-83acda350c93.png)
 
 
