@@ -73,7 +73,17 @@ Lịch sử ra đời của IPv6: Internet Engineering Task Force (IETF) là t�
 
 Đầu những năm 1990, IETF đã thừa nhận rằng cần phải có một phiên bản IP mới và họ bắt đầu bằng việc soạn thảo các yêu cầu mà bản IP này cần phải có. IP Next Generation (IPng) đã được tạo ra, sau đó trở thành IPv6 (RFC 1883) như ngày nay. IPv6 là giao thức lớp mạng chuẩn thứ 2 sau IPv4, được dùng cho truyền thông máy tính thông qua Internet và các mạng máy tính khác. IPv6 cung cấp một số chức năng hấp dẫn và thực sự là bước tiếp theo trong quá trình phát triển IP. Những cải tiến này bao gồm việc tăng không gian địa chỉ, định dạng header được sắp xếp hợp lý, header có thể mở rộng và khả năng duy trì tính riêng tư, toàn vẹn của thông tin được truyền trong mạng. IPv6 sau đó được chuẩn hóa hoàn chỉnh vào cuối năm 1998 trong RFC 2460. IPv6 đã hoàn thiện những thiếu sót mà IPv4 để lại và tạo ra những cách mới để truyền thông mà IPv4 không thể hỗ trợ.
 
+IPv6 cung cấp một số cải tiến so với IPv4. Ưu điểm của IPv6 được trình bày khá chi tiết trong các tài liệu liên quan. Dưới đây là những đặc tính tóm tắt của IPv6 và những cải tiến mà nó có thể cung cấp:
 
+* Không gian địa chỉ lớn hơn: Tăng từ 32bit lên 128bit.
+* Header của giao thức được cải tiến: Cải thiện hiệu suất chuyển tiếp gói tin.
+* Tự động cấu hình không trạng thái: Để các nút tự xác định địa chỉ của riêng mình.
+* Multicast: Tăng cường sử dụng truyền thông một chiều hiệu quả.
+* Jumbograms: Hỗ trợ các packet payload cực lớn cho hiệu quả cao hơn.
+* Bảo mật lớp mạng: Mã hóa và xác thực truyền thông.
+* Khả năng QoS (Quality of service): Đánh dấu QoS cho các gói tin và dán nhãn để giúp xác định những traffic cần được ưu tiên.
+* Anycast: Dịch vụ dự phòng sử dụng những địa chỉ không có cấu trúc đặc biệt.
+* Tính di động: Dễ dàng hơn khi xử lý với thiết bị di động hay chuyển vùng.
 
 
 
