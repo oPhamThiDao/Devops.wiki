@@ -97,6 +97,15 @@ IPv6 cung cấp một số cải tiến so với IPv4. Ưu điểm của IPv6 đ
 
 ## IP public
 
+IP public là một địa chỉ mà mỗi nhà cung cấp dịch vụ Internet (ISP) sử dụng để chuyển tiếp các yêu cầu internet đến một gia đình hoặc doanh nghiệp cụ thể, nó cũng giống như cách mà các dịch vụ giao hàng sử dụng địa chỉ thực hiện để vận chuyển những gói hàng đến tay người tiêu dùng một cách chính xác nhất.
+
+Phạm vi địa chỉ IP Publics: Mỗi một địa chỉ IP sẽ được sử dụng cho mục đích chung và một số địa chỉ khác sẽ được sử dụng vào mục đích riêng. Đây là nguyên nhân chính khiến các địa chỉ IP Private không thể trực tiếp truy cập Internet, vì chúng không thể giao tiếp đúng cách với theo một địa chỉ trừ khi chúng có một Router hậu thuẫn phía sau.
+
+Các phạm vi địa chỉ sau đây được bảo lưu bởi Internet Assigned Numbers Authority (IANA) để địa chỉ IP Private:
+
+* 0.0.0 đến 10.255.255.255
+* 16.0.0 đến 172.31.255.255
+* 168.0.0 đến 192.168.255.255
 
 
 ## IP tĩnh
