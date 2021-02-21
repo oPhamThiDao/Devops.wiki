@@ -15,3 +15,11 @@ Amazon RDS đảm nhận nhiều nhiệm vụ quản lý khó hay cũng như đ�
 - Ngoài bảo mật trong gói cơ sở dữ liệu của bạn, bạn có thể kiểm soát những ai có thể truy cập cơ sở dữ liệu RDS của bạn bằng cách sử dụng AWS Identity and Access Management (IAM) để xác định người dùng và quyền. Bạn cũng có thể giúp bảo vệ cơ sở dữ liệu của mình bằng cách đưa chúng vào một đám mây ảo riêng.
 
 ## DB instances
+Khối xây dựng cơ bản của Amazon RDS là DB instance. DB instance là một môi trường cơ sở dữ liệu biệt lập trong AWS Cloud. 
+
+Mỗi DB instance có thể chứa nhiều cơ sở dữ liệu do người dùng tạo. Bạn có thể truy cập DB instance bằng các công cụ và ứng dụng tương tự mà bạn sử dụng với một cá thể cơ sở dữ liệu độc lập. Bạn có thể tạo và thay đổi phiên bản DB bằng cách sử dụng CLI, Amazon RDS API hoặc AWS Management Console.
+
+Mỗi BD instance chạy một công cụ DB. Amazon RDS hiện hỗ trợ MySQL, MariaDB, PostgreSQL, Oracle và Microsoft SQL Server DB engine. Mỗi công cụ DB có các tính năng được hỗ trợ riêng và mỗi phiên bản của công cụ DB có thể bao gồm các tính năng cụ thể. Ngoài ra, mỗi công cụ DB có một tập hợp các tham số trong một nhóm tham số DB để kiểm soát hành vi của cơ sở dữ liệu mà nó quản lý.
+
+Khả năng tính toán và dung lượng bộ nhớ của một cá thể DB được xác định bởi lớp cá thể DB của nó. Bạn có thể chọn phiên bản DB đáp ứng tốt nhất nhu cầu của bạn. Nếu nhu cầu của bạn thay đổi theo thời gian, bạn có thể thay đổi các phiên bản DB. Để biết thông tin, hãy xem [DB instance classes.](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.DBInstanceClass.html).
+
