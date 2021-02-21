@@ -19,7 +19,13 @@ Khối xây dựng cơ bản của Amazon RDS là DB instance. DB instance là m
 
 Mỗi DB instance có thể chứa nhiều cơ sở dữ liệu do người dùng tạo. Bạn có thể truy cập DB instance bằng các công cụ và ứng dụng tương tự mà bạn sử dụng với một cá thể cơ sở dữ liệu độc lập. Bạn có thể tạo và thay đổi phiên bản DB bằng cách sử dụng CLI, Amazon RDS API hoặc AWS Management Console.
 
-Mỗi BD instance chạy một công cụ DB. Amazon RDS hiện hỗ trợ MySQL, MariaDB, PostgreSQL, Oracle và Microsoft SQL Server DB engine. Mỗi công cụ DB có các tính năng được hỗ trợ riêng và mỗi phiên bản của công cụ DB có thể bao gồm các tính năng cụ thể. Ngoài ra, mỗi công cụ DB có một tập hợp các tham số trong một nhóm tham số DB để kiểm soát hành vi của cơ sở dữ liệu mà nó quản lý.
+Mỗi BD instance chạy một công cụ DB. Amazon RDS hiện hỗ trợ engines: MySQL, MariaDB, PostgreSQL, Oracle và Microsoft SQL Server DB. Mỗi công cụ DB có các tính năng được hỗ trợ riêng và mỗi phiên bản của công cụ DB có thể bao gồm các tính năng cụ thể. Ngoài ra, mỗi công cụ DB có một tập hợp các tham số trong một nhóm tham số DB để kiểm soát hành vi của cơ sở dữ liệu mà nó quản lý.
 
-Khả năng tính toán và dung lượng bộ nhớ của một cá thể DB được xác định bởi lớp cá thể DB của nó. Bạn có thể chọn phiên bản DB đáp ứng tốt nhất nhu cầu của bạn. Nếu nhu cầu của bạn thay đổi theo thời gian, bạn có thể thay đổi các phiên bản DB. Để biết thông tin, hãy xem [DB instance classes.](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.DBInstanceClass.html).
+Khả năng tính toán và dung lượng bộ nhớ của một DB instance được xác định bởi lớp DB instance của nó. Bạn có thể chọn DB instance đáp ứng tốt nhất nhu cầu của bạn. Nếu nhu cầu của bạn thay đổi theo thời gian, bạn có thể thay đổi các DB phiên bản. Để biết thông tin, hãy xem [DB instance classes](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.DBInstanceClass.html).
 
+Lưu trữ DB instance có 3 loại sau: Magnetic, General Purpose (SSD) và Provisioned IOPS (PIOPS). Chúng khác nhau về hiệu suất và giá cả, bạn có thể điều chỉnh hiệu suất và chi phí lưu trữ phù hợp với nhu cầu của cơ sở dữ liệu. 
+
+Bạn có thể chạy DB instance trên đám mây riêng bằng dịch vụ Amazon Virtual Private Cloud (VPC). Khi sử dụng VPC, bạn có thể kiểm soát môi trường, có thể chọn dải địa chỉ IP, tạo mạng con và cấu hình danh sách định tuyến và kiểm soát truy cập.
+
+
+## AWS Regions and Availability Zones
