@@ -57,5 +57,31 @@ Demo: Tạo một phiên bản MySQL DB và kết nối với cơ sở dữ li�
 2. Chọn AWS Region cho DB instance.
 3. Trong ngăn điều hướng chọn Databases.
 4. Chọn Create database:
-
+![easy-create-mysql](https://user-images.githubusercontent.com/15027306/108631296-c2b00300-749b-11eb-9226-57bce46e71d8.png)
 5. Để sử dụng mật khẩu chính được tạo tự động cho phiên bản DB, hãy bật Auto generate a password. Nếu muốn nhập mật khẩu chính của bạn, hãy tắt Auto generate a password, sau đó nhập cùng một mật khẩu vào Master password and Confirm password.
+
+6. Trong danh sách Databases chọn tên của MySQL DB instance vừa được tạo:
+Trên RDS console, thông tin chi tiết về MySQL DB instance mới vừa tạo. DB instance có trạng thái tạo cho đến khi cá thể DB sẵn sàng sử dụng. Khi trạng thái thay đổi thành available, bạn có thể kết nối với phiên bản DB. Tùy thuộc vào lớp cá thể DB và dung lượng lưu trữ, có thể mất tới 20 phút trước khi cá thể mới có sẵn.
+
+![MySQL-Launch06](https://user-images.githubusercontent.com/15027306/108631455-9779e380-749c-11eb-8749-31e1af583b1e.png)
+
+7. Kết nối với cơ sở dữ liệu trên một phiên bản DB bằng MySQL monitor
+* Thông tin chi tiết của DB instance
+![MySQLConnect1](https://user-images.githubusercontent.com/15027306/108631294-c04da900-749b-11eb-8d9f-05bd4d257ff8.png)
+* Kết nối tới DB
+```
+PROMPT> mysql -h <endpoint> -P 3306 -u <mymasteruser> -p
+
+```
+Với: `<endpoint> ` là DNS của DB instance, <mymasteruser> là master username lúc tạo database cùng mật khẩu
+
+kết quả 
+```
+Welcome to the MySQL monitor.  Commands end with ; or \g.
+Your MySQL connection id is 350
+Server version: 5.6.40-log MySQL Community Server (GPL)
+
+Type 'help;' or '\h' for help. Type '\c' to clear the buffer.
+
+mysql>
+```
