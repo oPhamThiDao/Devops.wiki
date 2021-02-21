@@ -29,3 +29,26 @@ Bạn có thể chạy DB instance trên đám mây riêng bằng dịch vụ Am
 
 
 ## AWS Regions and Availability Zones
+
+Các tài nguyên điện toán đám mây của Amazon được đặt trong các cơ sở trung tâm dữ liệu có tính khả dụng cao ở các khu vực khác nhau trên thế giới (ví dụ: North America, Europe hoặc Asia). Mỗi vị trí trung tâm dữ liệu được gọi là một AWS Region.
+
+Mỗi AWS Region chứa nhiều vị trí riêng biệt được gọi là Availability Zones hoặc AZ. Mỗi Availability Zones được thiết kế để cách ly với các lỗi trong Availability Zones khác. Mỗi thiết bị đều được thiết kế để cung cấp kết nối mạng rẻ tiền, độ trễ thấp tới các Availability Zones khác trong cùng AWS Region. Bằng cách khởi chạy các phiên bản trong các Availability Zones riêng biệt, bạn có thể bảo vệ các ứng dụng của mình khỏi sự cố của một vị trí duy nhất. 
+
+Các standby instance được đặt ở các vùng sẵn có (Availability Zone –AZ) trong cùng  khu vực (region) với primary instance. Các AWS availability zone tuy trong cùng một region nhưng được Amazon thiết kế độc lập về hạ tầng phần cứng để đảm bảo không xảy ra tình trạng hỏng hóc cho toàn bộ AWS region.
+
+Amazon RDS chạy trên cùng một cơ sở hạ tầng đáng tin cậy được sử dụng bởi các dịch vụ Web Amazon khác. Khi bạn cung cấp một Multi-AZ DB Instance, Amazon RDS sẽ đồng bộ sao chép dữ liệu đến một instance dự phòng trong một Availability Zone (AZ) khác. Amazon RDS có nhiều tính năng khác giúp tăng cường độ tin cậy cho các production databases quan trọng, bao gồm tự động sao lưu (automated backups), chụp nhanh cơ sở dữ liệu (database snapshots), và thay thế máy chủ tự động (automatic host replacement).
+
+## Security
+
+Một nhóm bảo mật kiểm soát quyền truy cập vào một phiên bản DB. Nó làm như vậy bằng cách cho phép truy cập vào các dải địa chỉ IP hoặc các phiên bản Amazon EC2 mà bạn chỉ định.
+
+Amazon RDS giúp bạn kiểm soát truy cập mạng vào cơ sở dữ liệu của bạn một cách dễ dàng. Amazon RDS cũng cho phép bạn chạy các cơ sở dữ liệu instance của bạn trong Amazon Virtual Private Cloud (Amazon VPC), cho phép bạn cô lập các cơ sở dữ liệu instance của bạn và để kết nối với cơ sở hạ tầng CNTT hiện tại của bạn thông qua một IPsec VPN mã hóa theo tiêu chuẩn ngành. Nhiều loại công cụ RDS của Amazon cung cấp khả năng mã hóa.
+
+## Monitoring an Amazon RDS DB instance
+Với Amazon CloudWatch bạn có thể sử dụng nó để theo dõi hiệu suất và tình trạng của một BD instance.
+
+Biểu đồ hiệu suất CloudWatch được hiển thị trong bảng điều khiển Amazon RDS. Bạn cũng có thể đăng ký các sự kiện Amazon RDS để được thông báo về các thay đổi đối với DB instance, DB snapshot, DB parameter group hoặc DB security group.
+
+## How to work with Amazon RDS
+
+Demo tạo MySQL trong Amazon RDS
