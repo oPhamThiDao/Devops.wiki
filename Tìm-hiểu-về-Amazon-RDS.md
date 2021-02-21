@@ -57,7 +57,9 @@ Demo: Tạo một phiên bản MySQL DB và kết nối với cơ sở dữ li�
 2. Chọn AWS Region cho DB instance.
 3. Trong ngăn điều hướng chọn Databases.
 4. Chọn Create database:
+
 ![easy-create-mysql](https://user-images.githubusercontent.com/15027306/108631296-c2b00300-749b-11eb-9226-57bce46e71d8.png)
+
 5. Để sử dụng mật khẩu chính được tạo tự động cho phiên bản DB, hãy bật Auto generate a password. Nếu muốn nhập mật khẩu chính của bạn, hãy tắt Auto generate a password, sau đó nhập cùng một mật khẩu vào Master password and Confirm password.
 
 6. Trong danh sách Databases chọn tên của MySQL DB instance vừa được tạo:
@@ -67,7 +69,9 @@ Trên RDS console, thông tin chi tiết về MySQL DB instance mới vừa tạ
 
 7. Kết nối với cơ sở dữ liệu trên một phiên bản DB bằng MySQL monitor
 * Thông tin chi tiết của DB instance
+
 ![MySQLConnect1](https://user-images.githubusercontent.com/15027306/108631294-c04da900-749b-11eb-8d9f-05bd4d257ff8.png)
+
 * Kết nối tới DB
 ```
 PROMPT> mysql -h <endpoint> -P 3306 -u <mymasteruser> -p
