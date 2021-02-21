@@ -51,4 +51,11 @@ Biểu đồ hiệu suất CloudWatch được hiển thị trong bảng điều
 
 ## How to work with Amazon RDS
 
-Demo tạo MySQL trong Amazon RDS
+Demo: Tạo một phiên bản MySQL DB và kết nối với cơ sở dữ liệu trên một phiên bản MySQL DB
+
+1. Đăng nhập AWS Management Console và di chuyển đến Amazon RDS console tại https://console.aws.amazon.com/rds/
+2. Chọn AWS Region cho DB instance.
+3. Trong ngăn điều hướng chọn Databases.
+4. Chọn Create database:
+
+5. Để sử dụng mật khẩu chính được tạo tự động cho phiên bản DB, hãy bật Auto generate a password. Nếu muốn nhập mật khẩu chính của bạn, hãy tắt Auto generate a password, sau đó nhập cùng một mật khẩu vào Master password and Confirm password.
