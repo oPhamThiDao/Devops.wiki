@@ -89,3 +89,7 @@ Type 'help;' or '\h' for help. Type '\c' to clear the buffer.
 
 mysql>
 ```
+
+## Tài liệu tham khảo:
+
+https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html
