@@ -23,12 +23,48 @@ Mỗi BD instance chạy một công cụ DB. Amazon RDS hiện hỗ trợ engin
 
 Khả năng tính toán và dung lượng bộ nhớ của một DB instance được xác định bởi lớp DB instance của nó. Bạn có thể chọn DB instance đáp ứng tốt nhất nhu cầu của bạn. Nếu nhu cầu của bạn thay đổi theo thời gian, bạn có thể thay đổi các DB phiên bản. Để biết thông tin, hãy xem [DB instance classes](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.DBInstanceClass.html).
 
-Lưu trữ DB instance có 3 loại sau: Magnetic, General Purpose (SSD) và Provisioned IOPS (PIOPS). Chúng khác nhau về hiệu suất và giá cả, bạn có thể điều chỉnh hiệu suất và chi phí lưu trữ phù hợp với nhu cầu của cơ sở dữ liệu. 
-
 Bạn có thể chạy DB instance trên đám mây riêng bằng dịch vụ Amazon Virtual Private Cloud (VPC). Khi sử dụng VPC, bạn có thể kiểm soát môi trường, có thể chọn dải địa chỉ IP, tạo mạng con và cấu hình danh sách định tuyến và kiểm soát truy cập.
 
+## DB instance classes
 
-## AWS Regions and Availability Zones
+DB instance classes xác định khả năng tính toán và dung lượng bộ nhớ của một DB instance. DN instance classse phụ thuộc vào năng lượng xử lý và yêu cầu bộ nhớ.
+
+Amazone RDS hỗ trợ 3 loại instance classe: Standard, Memory Optimized, và Burstable Performance.
+
+Các Standard DB instance classes có sẵn: db.m6g, db.m5d, db.m5, db.m4 , db.m3, db.m1
+
+Memory Optimized: db.z1d, db.x1e, db.x1, db.r6g, db.r5b, db.r5d, db.r5, db.r4, db.r3, db.m2
+
+Burstable Performance: db.t3, db.t2
+
+## DB instance storage
+
+Các DB instance cho Amazon RDS cho MySQL, MariaDB, PostgreSQL, Oracle và Microsoft SQL Server sử dụng khối lượng Amazon Elastic Block Store (Amazon EBS) để lưu trữ cơ sở dữ liệu và nhật ký. Tùy thuộc vào dung lượng lưu trữ được yêu cầu, Amazon RDS tự động xếp chồng trên nhiều ổ Amazon EBS để nâng cao hiệu suất.
+
+Lưu trữ DB instance có 3 loại sau: Magnetic, General Purpose (SSD) và Provisioned IOPS (PIOPS). Chúng khác nhau về hiệu suất và giá cả, bạn có thể điều chỉnh hiệu suất và chi phí lưu trữ phù hợp với nhu cầu của cơ sở dữ liệu. 
+
+## Amazon RDS Backup & Restore
+
+Một trong những yêu cầu cở bản để đảm bảo độ tin cậy (reliability) của hệ thống đó là xây dựng cơ chế sao lưu dữ liệu (backup) và cơ chế khôi phục dữ liệu (restore) để “phòng hờ bất trắc”.
+
+Quá trình backup của Amazon RDS dựa trên việc tạo các bản sao lưu dữ liệu (database snapshot) và sử dụng các snapshot này để restore dữ liệu.
+
+Amazon RDS hỗ trợ tạo ra database snapshot theo 2 cách:
+
+- Tự động:
+
+Amazon RDS tạo các bản sao lưu một cách tự động hằng ngày theo khoảng thời gian cấu hình trước. Trong trường hợp không cấu hình thời gian backup, Amazon RDS tự động chọn thời gian dựa theo khu vực (region) của database instance.
+Các snapshot có khoảng thời gian lưu trữ: mặc định là 7 ngày và có thể cấu hình lại tối đa là 35 ngày. Sau khoảng thời gian lưu trữ, các snapshot sẽ tự động xóa và không thể được dùng để restore.
+Khi xóa database instance, Amazon RDS sẽ tự động tạo 1 final snapshot, các snapshot khác sẽ tự động xóa đi.
+
+- Thủ công:
+
+Snapshot được khởi tạo khi có yêu cầu của quản trị viên thông qua AWS Management Console, AWS RDS Command-Line Interface hoặc API.
+Các snapshot không có thời gian lưu trữ do đó có thể được dùng để restore bất kỳ lúc nào.
+Khi xóa database instance các snapshot sẽ được giữ lại và chỉ mất đi khi bạn chủ động xóa các snapshot này.
+
+
+## AWS Regions và Availability Zones
 
 Các tài nguyên điện toán đám mây của Amazon được đặt trong các cơ sở trung tâm dữ liệu có tính khả dụng cao ở các khu vực khác nhau trên thế giới (ví dụ: North America, Europe hoặc Asia). Mỗi vị trí trung tâm dữ liệu được gọi là một AWS Region.
 
@@ -44,13 +80,30 @@ Một nhóm bảo mật kiểm soát quyền truy cập vào một phiên bản 
 
 Amazon RDS giúp bạn kiểm soát truy cập mạng vào cơ sở dữ liệu của bạn một cách dễ dàng. Amazon RDS cũng cho phép bạn chạy các cơ sở dữ liệu instance của bạn trong Amazon Virtual Private Cloud (Amazon VPC), cho phép bạn cô lập các cơ sở dữ liệu instance của bạn và để kết nối với cơ sở hạ tầng CNTT hiện tại của bạn thông qua một IPsec VPN mã hóa theo tiêu chuẩn ngành. Nhiều loại công cụ RDS của Amazon cung cấp khả năng mã hóa.
 
-## Monitoring an Amazon RDS DB instance
+## Monitoring của một Amazon RDS DB instance
 Với Amazon CloudWatch bạn có thể sử dụng nó để theo dõi hiệu suất và tình trạng của một BD instance.
 
 Biểu đồ hiệu suất CloudWatch được hiển thị trong bảng điều khiển Amazon RDS. Bạn cũng có thể đăng ký các sự kiện Amazon RDS để được thông báo về các thay đổi đối với DB instance, DB snapshot, DB parameter group hoặc DB security group.
 
-## How to work with Amazon RDS
+## Chi phí DB Instance
+Việc tính toán tiền dựa vào các thành phần được sử dụng sau:
 
+DB instance hours (per hour): Dựa vào DB instance class của DB instance, Giá tiền sẽ được list ra theo giờ, Nhưng hoá đơn của bạn sẽ được tính toán theo giây và tối thiểu cho RDS billing là 10 phút
+
+Storage (GiB/tháng): Nếu bạn scale provisioned storage capacity trong tháng. Thì bill sẽ là pro-rated
+
+I/O request (1 triệu request mỗi tháng) : Áp dụng cho kiểu RDS magetic
+Provisioned IOPS (per IOPS per month)
+
+Backup storage (per GiB per month): Backup storage là việc lưu trữ được tự động liên kết với database backups
+
+Data transfer (per GB) : Là việc chuyển chuyển dữ liệu dữ instance với bên ngoài hoặc các service khác của AWS
+
+Bạn có thể tham khảo chi tiết chi phí của DB instance theo cơ sở dữ liệu khác nhau tại: https://aws.amazon.com/vi/rds/pricing/
+
+## Cách làm việc của Amazon RDS trên console
+
+Demo tạo MySQL trong Amazon RDS
 Demo: Tạo một phiên bản MySQL DB và kết nối với cơ sở dữ liệu trên một phiên bản MySQL DB
 
 1. Đăng nhập AWS Management Console và di chuyển đến Amazon RDS console tại https://console.aws.amazon.com/rds/
