@@ -6,13 +6,15 @@ Amazon RDS (Amazon Relational Database Service) là dịch vụ đám mây do Am
 
 Amazon RDS đảm nhận nhiều nhiệm vụ quản lý khó hay cũng như đơn giản của các quản trị cơ sở dữ liệu quan hệ:
 
-- Khi bạn mua một máy chủ, bạn sẽ nhận được CPU, bộ nhớ, storage, IOPS và tất cả được gói lại với nhau. Nhưng với Amazon RDS chúng được tách riêng để bạn có thể mở rộng quy mô chúng một các độc lập. Ví dụ: nếu bạn cần nhiều CPU hơn hay ít IOPS hơn hoặc bộ nhớ lớn hơn bạn có thể dễ dàng phân bỏ chúng.
-- Amazon RDS quản lý các bản sao lưu, vá phần mềm, tự động phát hiện lỗi và khôi phục.
-- Để mang lại trải nghiệm dịch vụ được quản lý, Amazon RDS không cung cấp quyền truy cập shell vào các phiên bản DB. Nó cũng hạn chế quyền truy cập vào các quy trình và bảng hệ thống nhất định yêu cầu các đặc quyền nâng cao.
-- Bạn có thể thực hiện sao lưu tự động khi cần hoặc tự tạo backup snapshot của riêng mình. Bạn có thể sử dụng các bản sao lưu này để khôi phục cơ sở dữ liệu. Quá trình khôi phục Amazon RDS hoạt động đáng tin cậy và hiệu quả.
-- Các hệ quản trị cơ sở dữ liệu quan hệ mà Amazon đang hỗ trợ: SQL Server, MariaDB, MySQL, MariaDB, PostgreSQL, Oracle, Microsoft SQL Server, Aurora.
-- Bạn có thể có được tính khả dụng cao với phiên bản chính và phiên bản phụ đồng bộ mà bạn có thể thất bại khi có sự cố. Bạn cũng có thể sử dụng MariaDB, Microsoft SQL Server, MySQL, Oracle và PostgreSQL đọc bản sao để tăng tỷ lệ đọc.
-- Ngoài bảo mật trong gói cơ sở dữ liệu của bạn, bạn có thể kiểm soát những ai có thể truy cập cơ sở dữ liệu RDS của bạn bằng cách sử dụng AWS Identity and Access Management (IAM) để xác định người dùng và quyền. Bạn cũng có thể giúp bảo vệ cơ sở dữ liệu của mình bằng cách đưa chúng vào một đám mây ảo riêng.
+* Khi bạn mua một máy chủ, bạn sẽ nhận được CPU, bộ nhớ, storage, IOPS và tất cả được gói lại với nhau. Nhưng với Amazon RDS chúng được tách riêng để bạn có thể mở rộng quy mô chúng một các độc lập. Ví dụ: nếu bạn cần nhiều CPU hơn hay ít IOPS hơn hoặc bộ nhớ lớn hơn bạn có thể dễ dàng phân bỏ chúng.
+* Amazon RDS quản lý các bản sao lưu, vá phần mềm, tự động phát hiện lỗi và khôi phục.
+* Để mang lại trải nghiệm dịch vụ được quản lý, Amazon RDS không cung cấp quyền truy cập shell vào các phiên bản DB. Nó cũng hạn chế quyền truy cập vào các quy trình và bảng hệ thống nhất định yêu cầu các đặc quyền nâng cao.
+* Bạn có thể thực hiện sao lưu tự động khi cần hoặc tự tạo backup snapshot của riêng mình. Bạn có thể sử dụng các bản sao lưu này để khôi phục cơ sở dữ liệu. Quá trình khôi phục Amazon RDS hoạt động đáng tin cậy và hiệu quả.
+* Ngoài bảo mật trong gói cơ sở dữ liệu của bạn, bạn có thể kiểm soát những ai có thể truy cập cơ sở dữ liệu RDS của bạn bằng cách sử dụng AWS Identity and Access Management (IAM) để xác định người dùng và quyền. Bạn cũng có thể giúp bảo vệ cơ sở dữ liệu của mình bằng cách đưa chúng vào một đám mây ảo riêng.
+* Các hệ quản trị cơ sở dữ liệu quan hệ mà Amazon RDS hỗ trợ hiện nay gồm có:
+	* SQL Server, Oracle (yêu cầu bản quyền).
+	* MySQL, PostgreSQL, MariaDB (mã nguồn mở).
+	* Amazon Aurora: được phát triển bởi Amazon với hiệu suất được Amazon “quảng cáo” là tốt hơn 5 lần so với MySQL và tốt hơn 2 lần PostgreSQL. Aurora được Amazon phát triển với tham vọng là một giải pháp thay thế cho MySQL và PostgreSQL do đó Aurora hoàn toàn tương thích với MySQL và PostgreSQL, có nghĩa bạn có các mã nguồn, ứng dụng, drivers hoặc các công cụ dành cho MySQL và PostgreSQL đều có thể sử dụng cho Aurora.
 
 ## DB instances
 Khối xây dựng cơ bản của Amazon RDS là DB instance. DB instance là một môi trường cơ sở dữ liệu biệt lập trong AWS Cloud. 
@@ -64,15 +66,45 @@ Các snapshot không có thời gian lưu trữ do đó có thể được dùng
 Khi xóa database instance các snapshot sẽ được giữ lại và chỉ mất đi khi bạn chủ động xóa các snapshot này.
 
 
-## AWS Regions và Availability Zones
+## Regions, Availability Zones và Local Zones
 
-Các tài nguyên điện toán đám mây của Amazon được đặt trong các cơ sở trung tâm dữ liệu có tính khả dụng cao ở các khu vực khác nhau trên thế giới (ví dụ: North America, Europe hoặc Asia). Mỗi vị trí trung tâm dữ liệu được gọi là một AWS Region.
+Các tài nguyên điện toán đám mây của Amazon được lưu trữ ở nhiều địa điểm trên toàn thế giới. Các vị trí này bao gồm AWS Regions, Availability Zones, và Local Zones. Mỗi AWS Region là một khu vực địa lý riêng biệt. Mỗi AWS Region có nhiều vị trí biệt lập được gọi là Availability Zones.
 
-Mỗi AWS Region chứa nhiều vị trí riêng biệt được gọi là Availability Zones hoặc AZ. Mỗi Availability Zones được thiết kế để cách ly với các lỗi trong Availability Zones khác. Mỗi thiết bị đều được thiết kế để cung cấp kết nối mạng rẻ tiền, độ trễ thấp tới các Availability Zones khác trong cùng AWS Region. Bằng cách khởi chạy các phiên bản trong các Availability Zones riêng biệt, bạn có thể bảo vệ các ứng dụng của mình khỏi sự cố của một vị trí duy nhất. 
+Mỗi Availability Zones được thiết kế để cách ly với các lỗi trong Availability Zones khác. Mỗi thiết bị đều được thiết kế để cung cấp kết nối mạng rẻ tiền, độ trễ thấp tới các Availability Zones khác trong cùng AWS Region. Bằng cách khởi chạy các phiên bản trong các Availability Zones riêng biệt, bạn có thể bảo vệ các ứng dụng của mình khỏi sự cố của một vị trí duy nhất. 
 
 Các standby instance được đặt ở các vùng sẵn có (Availability Zone –AZ) trong cùng  khu vực (region) với primary instance. Các AWS availability zone tuy trong cùng một region nhưng được Amazon thiết kế độc lập về hạ tầng phần cứng để đảm bảo không xảy ra tình trạng hỏng hóc cho toàn bộ AWS region.
 
 Amazon RDS chạy trên cùng một cơ sở hạ tầng đáng tin cậy được sử dụng bởi các dịch vụ Web Amazon khác. Khi bạn cung cấp một Multi-AZ DB Instance, Amazon RDS sẽ đồng bộ sao chép dữ liệu đến một instance dự phòng trong một Availability Zone (AZ) khác. Amazon RDS có nhiều tính năng khác giúp tăng cường độ tin cậy cho các production databases quan trọng, bao gồm tự động sao lưu (automated backups), chụp nhanh cơ sở dữ liệu (database snapshots), và thay thế máy chủ tự động (automatic host replacement).
+
+## High availability (Multi-AZ)
+
+Dịch vụ Multi-AZ của Amazon RDS tăng cường độ sẵn sàng và độ bền của phiên bản Cơ sở dữ liệu (CSDL) RDS, biến các phiên bản này phù hợp với các khối lượng công việc cơ sở dữ liệu sản xuất.
+
+Khi bạn kích hoạt Multi-AZ cho database instance, Amazon RDS sẽ tự động tạo một instance chính (primary instance) và đồng bộ dữ liệu sang các instance dự phòng (standby instance) ở chế độ chờ. 
+
+Các standby instance được đặt ở các vùng sẵn có (Availability Zone –AZ) trong cùng  khu vực (region) với primary instance. Các AWS availability zone tuy trong cùng một region nhưng được Amazon thiết kế độc lập về hạ tầng phần cứng để đảm bảo không xảy ra tình trạng hỏng hóc cho toàn bộ AWS region.
+
+Các standby instance giao tiếp với primary instance thông qua kết nối đồng bộ (synchronous connection).
+
+Trong hệ thống Amazon RDS có Multi-AZ luôn có một database instance đóng với trò chính trong việc đáp ứng truy xuất dữ liệu của hệ thống được gọi master DB. Các database instance khác đóng vai trò là dự phòng sẽ được gọi standby DB. Trong trường hợp xảy ra sự cố và bảo trị master DB, Amazon RDS sẽ tự động hoán đổi vị trí master và standby bằng các thay đổi CNAME của DNS server. Bằng cách này, RDS Multi-AZ sẽ luôn đảm bảo tính sẵn có (availability) cho hệ thống.
+
+Nhìn chung thì Multi-AZ chỉ tạo các bản sao dữ liệu và đặt trong cùng 1 vùng địa lí để đảm tính sẵn sàng của hệ thống, vậy muốn nếu ta muốn tăng hiệu suất và mở rộng hệ thống database trên toàn thế giới thì sao? Để đáp ứng nhu cầu này, Amazon RDS ra đời Read Replicas.
+
+#### Read Replicas
+
+Với read replica (bản sao chỉ đọc), Amazon RDS cung cấp khả năng tạo 1 hoặc nhiều nhân bản database từ 1 database nguồn.
+
+Các read replica sẽ chia sẻ workload với master database để nâng cao hiệu suất đọc đáp ứng cho các hệ thống ứng dụng có lưu lượng truy cập lớn.
+
+Khác với các standby database của Multi-AZ, các read replica có thể được đặt ở các khu vực khác nhau của AWS. Đây là khả năng lí tưởng cho việc phát triển hệ thống database trên toàn cầu.
+
+Các read replica chỉ có thể đọc và giao tiếp với master database thông qua kết nối bất đồng bộ:
+
+Hiện tại Amazon RDS, chỉ hỗ trợ cho các loại dabase engine mã nguồn mở như MySQL, PostgreSQL, MariaDB và Amazon Aurora. Tùy thuộc vào loại database engine, số lượng tối đa của read replica sẽ khác nhau.
+
+Riêng với Amazon Aurora tiếp tục mở rộng lợi ích của Multi-AZ bằng cách sử dụng lớp lưu trữ được ảo hóa trên SSD được xây dựng có mục đích cho khối lượng công việc của cơ sở dữ liệu. Nó sẽ tự động sao chép bộ lưu trữ của bạn ra sáu hướng trên ba Vùng sẵn sàng. Amazon Aurora được thiết kế để có khả năng chịu lỗi, xử lý tình huống mất đến tối đa hai bản sao dữ liệu một cách minh bạch mà không ảnh hưởng đến khả năng ghi cơ sở dữ liệu và đến tối đa ba bản sao không ảnh hưởng đến khả năng đọc cơ sở dữ liệu. Aurora luôn sao chép dữ liệu của bạn qua ba Vùng sẵn sàng, bất kể cơ sở dữ liệu của bạn có sử dụng bản sao chỉ có quyền đọc hay không.
+
+Aurora có nhiều lợi ích vậy bởi có lẽ là "hàng nhà" của Amazon
 
 ## Security
 
@@ -102,7 +134,6 @@ Data transfer (per GB) : Là việc chuyển chuyển dữ liệu dữ instance 
 Bạn có thể tham khảo chi tiết chi phí của DB instance theo cơ sở dữ liệu khác nhau tại: https://aws.amazon.com/vi/rds/pricing/
 
 ## Cách làm việc của Amazon RDS trên console
-
 Demo tạo MySQL trong Amazon RDS
 Demo: Tạo một phiên bản MySQL DB và kết nối với cơ sở dữ liệu trên một phiên bản MySQL DB
 
