@@ -9,10 +9,8 @@ Cụ thể đến hiện tại chính xác Sonarqube hỗ trợ 27 ngôn ngữ l
 
 Sonarqube có 4 loại phiên bản với cách tính phí khác nhau: Commiunity, Developer, Enterprise, Data Center.
 
-Riêng phiên bản Commiunity là được miễn phí - được cung cấp cho các nhà phát triển và nhóm phát triển một giải pháp thông minh và tích hợp để review code. Nhưng phiên bản này chỉ hỗ trợ 15 ngôn ngữ khác nhau thông qua tích hợp trực tiếp trên 15 ngôn ngữ lập trình thôi.
+Riêng phiên bản Commiunity là được miễn phí - được cung cấp cho các nhà phát triển và nhóm phát triển một giải pháp thông minh và tích hợp để review code. Các nhà phát triển có thể cải thiện khả năng bảo trì, độ tin cậy và bảo mật trên 15 ngôn ngữ lập trình thông qua tích hợp trực tiếp IDE phổ biến.
 
+Còn các phiên bản Developer, Enterprise, Data Center sẽ phải trả phí cho các phiên bản này. Các phiên bản này được định giá mỗi năm và dựa trên số lượng dòng mã được phân tích tối đa sẽ tính ra được phí phải trả - nghĩa là Sonarqube phân tích bao nhiêu dòng code (LOC) - bạn sẽ trả phí bấy nhiều và định kỳ phải trả là theo năm.
 
-
-
-
-
+Đưới đây bảng tính phí cho mỗi phiên bản:
