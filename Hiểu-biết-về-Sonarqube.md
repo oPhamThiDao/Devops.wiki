@@ -11,6 +11,16 @@ Sonarqube có 4 loại phiên bản với cách tính phí khác nhau: Commiunit
 
 Riêng phiên bản Commiunity là được miễn phí - được cung cấp cho các nhà phát triển và nhóm phát triển một giải pháp thông minh và tích hợp để review code. Các nhà phát triển có thể cải thiện khả năng bảo trì, độ tin cậy và bảo mật trên 15 ngôn ngữ lập trình thông qua tích hợp trực tiếp IDE phổ biến.
 
-Còn các phiên bản Developer, Enterprise, Data Center sẽ phải trả phí cho các phiên bản này. Các phiên bản này được định giá mỗi năm và dựa trên số lượng dòng mã được phân tích tối đa sẽ tính ra được phí phải trả - nghĩa là Sonarqube phân tích bao nhiêu dòng code (LOC) - bạn sẽ trả phí bấy nhiều và định kỳ phải trả là theo năm.
+Còn các phiên bản Developer, Enterprise, Data Center sẽ phải trả phí khi sử dụng nó. Các phiên bản này được định giá mỗi năm và dựa trên số lượng dòng mã được phân tích tối đa sẽ tính ra được phí phải trả - nghĩa là Sonarqube phân tích bao nhiêu dòng code (LOC) - bạn sẽ trả phí bấy nhiều và định kỳ phải trả là theo năm.
+
+Vậy các dòng mã (Lines of code - LOC) sẽ được tính như thế nào?
+
+LOC được tính bằng cách tổng hợp LOC của dự án được phân tích. Số LOC cho dự án là số LOC của nhánh lớn nhất của dự án.
 
 Đưới đây bảng tính phí cho mỗi phiên bản:
+
+* Developer Edition: https://www.sonarqube.org/trial-request/developer-edition/
+* 
+
+
+Một tiện ích của Sonarqube, bạn có thể tạo tài khoản free trong 14 ngày để trải nghiệm những lợi ích của nó.
