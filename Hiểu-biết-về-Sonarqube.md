@@ -59,3 +59,8 @@ LOC được tính bằng cách tổng hợp LOC của dự án được phân t
 |> 1 Billion|Upon request|
 
 - Một tiện ích của Sonarqube, bạn có thể tạo tài khoản free trong 14 ngày để trải nghiệm những lợi ích của nó.
+
+## Sonarqube phân tích cái gì?
+
+Tùy thuộc vào phiên bản Sonarqube có thể phân tích tới 27 ngôn ngữ khác nhau. Kết quả trả về sau mỗi lần phân tích là các thước đo chất lượng và các vấn đề - trường hợp phá vỡ quy tắc coding.
+
