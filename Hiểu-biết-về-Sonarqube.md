@@ -13,14 +13,37 @@ Riêng phiên bản Commiunity là được miễn phí - được cung cấp ch
 
 Còn các phiên bản Developer, Enterprise, Data Center sẽ phải trả phí khi sử dụng nó. Các phiên bản này được định giá mỗi năm và dựa trên số lượng dòng mã được phân tích tối đa sẽ tính ra được phí phải trả - nghĩa là Sonarqube phân tích bao nhiêu dòng code (LOC) - bạn sẽ trả phí bấy nhiều và định kỳ phải trả là theo năm.
 
-Vậy các dòng mã (Lines of code - LOC) sẽ được tính như thế nào?
+**Vậy các dòng mã (Lines of code - LOC) sẽ được tính như thế nào?**
 
 LOC được tính bằng cách tổng hợp LOC của dự án được phân tích. Số LOC cho dự án là số LOC của nhánh lớn nhất của dự án.
 
-Đưới đây bảng tính phí cho mỗi phiên bản:
+**Đưới đây bảng tính phí cho mỗi phiên bản:**
 
-* Developer Edition: https://www.sonarqube.org/trial-request/developer-edition/
-* 
+* [Developer Edition](https://www.sonarqube.org/trial-request/developer-edition/)
+
+| Số dòng mã | Giá mỗi năm tính bằng € |
+|--|--|
+|100,000|	€120|
+|250,000|	€900|
+|500,000|	€1,800|
+|1 Million|	€3,000|
+|2 Million|	€6,000|
+|5 Million|	€17,500|
+|10 Million|	€36,000|
+|20 Million|	€50,000|
+
+* [Enterprise Edition](https://www.sonarqube.org/trial-request/enterprise-edition/)
+
+|Số dòng mã| Giá mõi năm tính bằng € |
+|--|--|
+|1 Million|	€15,000|
+|5 Million|	€25,000|
+|10 Million|	€37,500|
+|20 Million|	€50,000|
+|30 Million|	€75,000|
+|50 Million|	€90,000|
+|75 Million|	€125,000|
+|100 Million|	€180,000|
 
 
-Một tiện ích của Sonarqube, bạn có thể tạo tài khoản free trong 14 ngày để trải nghiệm những lợi ích của nó.
+- Một tiện ích của Sonarqube, bạn có thể tạo tài khoản free trong 14 ngày để trải nghiệm những lợi ích của nó.
