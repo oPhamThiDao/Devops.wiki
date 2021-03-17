@@ -45,5 +45,17 @@ LOC được tính bằng cách tổng hợp LOC của dự án được phân t
 |75 Million|	€125,000|
 |100 Million|	€180,000|
 
+* [Data center](https://www.sonarsource.com/plans-and-pricing/data-center/)
+
+|Số dòng mã| Giá mõi năm tính bằng € |
+|--|--|
+|20 Million|€100,000|
+|50 Million|€150,000|
+|75 Million|€200,000|
+|100 Million|€250,000|
+|250 Million|€400,000|
+|500 Million|€600,000|
+|1 Billion|€1,000,000|
+|> 1 Billion|Upon request|
 
 - Một tiện ích của Sonarqube, bạn có thể tạo tài khoản free trong 14 ngày để trải nghiệm những lợi ích của nó.
