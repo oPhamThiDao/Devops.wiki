@@ -160,4 +160,34 @@ Security Hotspot: 2
 
 Tổng cộng có 48 rules một con số khá khiêm tốn.
 
-Về phân tích lỗ hổng bảo mật thì cũng chỉ có 2 rules - Security Hotspot
+Về phân tích lỗ hổng bảo mật thì cũng chỉ có 2 rules - Security Hotspot với quy tắc chi tiết sau:
+
+1. Using hardcoded IP addresses is security-sensitive:
+
+```
+Recommended Secure Coding Practices
+
+	Don't hard-code the IP address in the source code, instead make it configurable with environment variables, configuration files, or a similar approach. Alternatively, if confidentially is not required a domain name can be used since it allows to change the destination quickly without having to rebuild the software.
+
+Sensitive Code Example
+
+	ip = "192.168.12.42"; // Sensitive
+    
+Compliant Solution
+
+	ip = IP_ADDRESS; // Compliant
+```
+
+2. Hard-coded credentials are security-sensitive
+
+```
+Because it is easy to extract strings from an application source code or binary, credentials should not be hard-coded. This is particularly true for applications that are distributed or that are open-source.
+
+In the past, it has led to the following vulnerabilities:
+
+  * CVE-2019-13466
+  * CVE-2018-15389
+
+Credentials should be stored outside of the code in a configuration file, a database, or a management service for secrets.
+
+```
