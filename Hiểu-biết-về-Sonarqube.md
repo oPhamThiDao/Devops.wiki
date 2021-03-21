@@ -64,7 +64,31 @@ LOC được tính bằng cách tổng hợp LOC của dự án được phân t
 
 Tùy thuộc vào phiên bản Sonarqube có thể phân tích tới 27 ngôn ngữ khác nhau.
 
+### Issues
+
 Kết quả sau mỗi phân tích Sonaqube sẽ trả về danh sách issue mỗi khi đoạn mã vi phạm quy tắc coding (coding rule). Tập hợp các quy tắc mã được xác định thông qua Hồ sơ chất lượng (Quality Profiles) liên quan cho từng mỗi ngôn ngữ trong dự án.
+
+Với mỗi issues sẽ được Sonarqube đánh giá với 5 mức độ nghiêm trọng như sau, để nhà phát triển có hiểu được mức độ ảnh hưởng của issue:
+1. BLOCKER
+	
+    Lỗi có khả năng cao ảnh hưởng đến hành vi của ứng dụng trong quá trình sản xuất: rò rỉ bộ nhớ, kết nối JDBC không được tiết lộ, .... Mã PHẢI được sửa ngay lập tức.
+    
+2. CRITICAL
+
+	Lỗi có xác suất thấp ảnh hưởng đến hành vi của ứng dụng trong quá trình sản xuất hoặc sự cố đại diện cho lỗ hổng bảo mật: khối bắt trống, chèn SQL, ... Mã PHẢI được xem xét ngay lập tức.
+3. MAJOR
+
+	Lỗ hổng chất lượng có thể ảnh hưởng lớn đến năng suất của nhà phát triển: đoạn mã không được che đậy, khối trùng lặp, thông số không sử dụng, ..
+    
+4. MINOR
+
+	Lỗ hổng chất lượng có thể ảnh hưởng một chút đến năng suất của nhà phát triển: dòng không được quá dài, câu lệnh "switch" phải có ít nhất 3 trường hợp, ...
+
+5. INFO
+
+	Không phải lỗi hay sai sót về chất lượng, chỉ là một phát hiện
+
+### Rules
 
 **Sonarqube phân tích theo coding rules và được Sonarqube phân làm 4 loại**
 1. Bug
@@ -92,6 +116,20 @@ Kết quả sau mỗi phân tích Sonaqube sẽ trả về danh sách issue mỗ
 	Các điểm nóng bảo mật không được chỉ định mức độ nghiêm trọng vì không biết liệu có thực sự là lỗ hổng cơ bản hay không nên với các issue về rule này sonarqube mới chỉ đánh đấu để người pháp triển đánh giá có cần áp dụng hay không.
     
     
-    
+**Có thể thấy 2 rules Security Hotspot và Vulnerability là điểm sáng trong Sonarqube. Chúng đều là phân tích về lỗi hổng bảo mật nhưng có điểm gì khác giữ 2 rule này?**
+
+Sự khác biệt chính giữa Vulnerability và Hotspot là cần phải xem xét trước khi quyết định có áp dụng bản sửa lỗi hay không.
+
+* Với Hotspot: Một đoạn mã nhạy cảm với bảo mật được đánh dấu, nhưng bảo mật tổng thể của ứng dụng có thể không bị ảnh hưởng. Nhà phát triển tùy thuộc vào việc xem xét mã để xác định xem có cần sửa chữa để bảo mật mã hay không.
+
+* Với Vulnerability: Một vấn đề ảnh hưởng đến bảo mật của ứng dụng đã được phát hiện cần được khắc phục ngay lập tức.
+
+Ví dụ về lỗi bảo mật RSPEC-2092 trong đó khuyến nghị sử dụng cờ bảo mật cookie để ngăn cookie được gửi qua các kết nối không phải HTTPS nhưng cần xem xét lại vì:
+
+* HTTPS là biện pháp bảo vệ chính chống lại các cuộc tấn công MITM và vì vậy cờ an toàn chỉ là một biện pháp bảo vệ bổ sung trong trường hợp có một số lỗi bảo mật mạng.
+
+* Cookie có thể được thiết kế để gửi ở mọi nơi (bao gồm các trang web không phải HTTPS) vì đó là cookie theo dõi hoặc tương tự.
+
+Vì vậy các issues về hotspots chỉ đánh dấu và đưa ra các mối đe dọa và hướng dẫn người phát triển chọn các biện pháp bảo vệ phụ hợp theo ngữ cảnh.
 
 
