@@ -62,5 +62,36 @@ LOC được tính bằng cách tổng hợp LOC của dự án được phân t
 
 ## Sonarqube phân tích cái gì?
 
-Tùy thuộc vào phiên bản Sonarqube có thể phân tích tới 27 ngôn ngữ khác nhau. Kết quả trả về sau mỗi lần phân tích là các thước đo chất lượng và các vấn đề - trường hợp phá vỡ quy tắc coding.
+Tùy thuộc vào phiên bản Sonarqube có thể phân tích tới 27 ngôn ngữ khác nhau.
+
+Kết quả sau mỗi phân tích Sonaqube sẽ trả về danh sách issue mỗi khi đoạn mã vi phạm quy tắc coding (coding rule). Tập hợp các quy tắc mã được xác định thông qua Hồ sơ chất lượng (Quality Profiles) liên quan cho từng mỗi ngôn ngữ trong dự án.
+
+**Sonarqube phân tích theo coding rules và được Sonarqube phân làm 4 loại**
+1. Bug
+
+    Content: Các lỗi này sẽ làm hỏng mã của bạn và cần được sửa ngay lập tức.
+    
+	Impact: Điều tồi tệ nhất có thể khiến ứng dụng bị treo hoặc làm hỏng dữ liệu được lưu trữ không?
+
+	Likelihood: Xác suất mà Điều tồi tệ nhất sẽ xảy ra là bao nhiêu?
+
+2. Vulnerability
+    
+    Content: Một điểm trong mã của bạn được mở để tấn công.
+    
+	Impact: Việc khai thác Điều tồi tệ nhất có thể dẫn đến thiệt hại đáng kể cho tài sản của bạn hoặc người dùng của bạn không?
+
+	Likelihood: Xác suất để một hacker có thể khai thác Điều tồi tệ nhất là bao nhiêu?
+
+3. Code Smell
+
+    Contnet: Một vấn đề về khả năng bảo trì khiến mã của bạn khó hiểu và khó bảo trì.
+    
+4. Security Hotspot
+
+	Các điểm nóng bảo mật không được chỉ định mức độ nghiêm trọng vì không biết liệu có thực sự là lỗ hổng cơ bản hay không nên với các issue về rule này sonarqube mới chỉ đánh đấu để người pháp triển đánh giá có cần áp dụng hay không.
+    
+    
+    
+
 
