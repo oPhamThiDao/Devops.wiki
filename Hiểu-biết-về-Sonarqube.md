@@ -133,3 +133,31 @@ Ví dụ về lỗi bảo mật RSPEC-2092 trong đó khuyến nghị sử dụn
 Vì vậy các issues về hotspots chỉ đánh dấu và đưa ra các mối đe dọa và hướng dẫn người phát triển chọn các biện pháp bảo vệ phụ hợp theo ngữ cảnh.
 
 
+
+## Đánh giá khả năng phân tích ngôn ngữ Ruby
+
+**Hiện tại tổng số các quy tắc mà sonarqube phân tích cho tổng 27 ngôn ngữ như sau:**
+
+Bug: 919
+
+Vulnerability: 269
+
+Code Smell: 3k
+
+Security Hotspot: 312
+
+Một con số khá ấn tượng để phân tích mã cho mình dự án. Nhưng những con số này dường như lại dành nhiều cho ngôn ngữ Java - 642 rules, C++ - 534 rules, C# - 421 rules. Đây là 3/27 ngôn ngữ đã chiếm hơn nửa số rules, nhưng cũng thể hiểu đây có thể là ngôn ngữ nhà của sonarqube bởi bản thân sonarqube đã xử dụng java làm ngôn ngữ chính để phải triển.
+
+**Nhưng đến với ngôn ngữ Ruby thì số rules còn lại như sau:**
+
+Bug: 8
+
+Vulnerability: 0
+
+Code Smell: 38
+
+Security Hotspot: 2
+
+Tổng cộng có 48 rules một con số khá khiêm tốn.
+
+Về phân tích lỗ hổng bảo mật thì cũng chỉ có 2 rules - Security Hotspot
