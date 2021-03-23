@@ -208,3 +208,5 @@ Tổng số rules của PHP là 237 rules - một số khá ấn tượng so v�
 **Mở rộng**
 
 Nếu muốn trải nghiệm khả năng phân tích, tự động review code của sonarqube bạn có thể truy cập tại https://sonarcloud.io  và đăng nhập bằng tài khoản github, gitlab, bitbucket hay Azure DevOps - Bạn sẽ không phải mất chi phí gì đối các project public.
+
+Thông tin chi tiết giá: https://sonarcloud.io/pricing
