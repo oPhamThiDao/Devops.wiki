@@ -17,7 +17,7 @@ Còn các phiên bản Developer, Enterprise, Data Center sẽ phải trả phí
 
 LOC được tính bằng cách tổng hợp LOC của dự án được phân tích. Số LOC cho dự án là số LOC của nhánh lớn nhất của dự án.
 
-**Đưới đây bảng tính phí cho mỗi phiên bản:**
+**Dưới đây bảng tính phí cho mỗi phiên bản:**
 
 * [Developer Edition](https://www.sonarqube.org/trial-request/developer-edition/)
 
@@ -134,7 +134,7 @@ Vì vậy các issues về hotspots chỉ đánh dấu và đưa ra các mối �
 
 
 
-## Đánh giá khả năng phân tích ngôn ngữ Ruby
+## Đánh giá khả năng phân tích ngôn ngữ Ruby và PHP
 
 **Hiện tại tổng số các quy tắc mà sonarqube phân tích cho tổng 27 ngôn ngữ như sau:**
 
@@ -191,3 +191,20 @@ In the past, it has led to the following vulnerabilities:
 Credentials should be stored outside of the code in a configuration file, a database, or a management service for secrets.
 
 ```
+
+**Tuy nhiên đối với ngôn ngữ PHP số lượng rules cũng khá ấn tượng**
+
+Bug: 40
+
+Vulnerability: 37
+
+Code Smell: 133
+
+Security Hotspot: 27
+
+Tổng số rules của PHP là 237 rules - một số khá ấn tượng so với Ruby nhưng đối Java thì con số này cũng bằng 1/3.
+
+
+**Mở rộng**
+
+Nếu muốn trải nghiệm khả năng phân tích, tự động review code của sonarqube bạn có thể truy cập tại https://sonarcloud.io  và đăng nhập bằng tài khoản github, gitlab, bitbucket hay Azure DevOps - Bạn sẽ không phải mất chi phí gì đối các project public.
