@@ -27,3 +27,17 @@ QuickSight tận dụng các chức năng máy học (ML) đã được kiểm c
 4. Đặt câu hỏi về dữ liệu, nhận ngay câu trả lời
 
 Với QuickSight, bạn có thể nhanh chóng nhận câu trả lời cho những câu hỏi kinh doanh được đặt ra ở dạng ngôn ngữ tự nhiên. Trước đây, nếu muốn có câu trả lời cho các câu hỏi như vậy, người dùng doanh nghiệp phải chờ đội ngũ BI cập nhật mô hình và bảng thông tin. Quá trình đó có thể mất vài tuần mới hoàn tất. Nhưng với chức năng mới truy vấn ngôn ngữ tự nhiên dựa trên máy học của QuickSight với tên gọi Q, bạn chỉ cần dùng tiếng Anh giản đơn rồi nhập câu hỏi vào thanh tìm kiếm (ví dụ: đâu là xu hướng bán hàng so với cùng kỳ năm ngoái?) và nhận được câu trả lời trong vài giây. Q trích xuất thuật ngữ và ý định từ câu hỏi của người dùng, lấy dữ liệu tương ứng từ nguồn rồi trả về câu trả lời dưới dạng số, biểu đồ hoặc bảng.
+
+### Mô tả chức năng của QuickSight
+
+1. Phân tích nhúng
+
+Tích hợp liền mạch chức năng này vào cả bảng thông tin tác giả và khán giả trong ứng dụng của bạn.
+
+2. ML Insights
+
+Tóm tắt các số liệu kinh doanh ở ngôn ngữ giản đơn hoặc dùng máy học để dự đoán kết quả, chẳng hạn như phát hiện điểm bất thường hay dự báo mà không cần có kinh nghiệm về khoa học dữ liệu.
+
+3. Amazon QuickSight Q
+
+Đặt câu hỏi bằng ngôn ngữ tự nhiên trên toàn bộ dữ liệu và nhận câu trả lời trong vài giây.
