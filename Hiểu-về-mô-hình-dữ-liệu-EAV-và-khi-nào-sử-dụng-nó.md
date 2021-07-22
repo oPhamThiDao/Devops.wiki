@@ -109,9 +109,6 @@ Sau khi chạy truy vấn trên, chúng ta có thể thấy thuộc tính 'name'
 
 Để có được danh sách tất cả các sản phẩm và tên của chúng, chúng ta có thể sử dụng một truy vấn như sau:
 
-## Tài liệu tham khảo
-https://inviqa.com/blog/understanding-eav-data-model-and-when-use-it?fbclid=IwAR36u1-q2UWRfrVVN7g2QOIvi_47-58Lu-_io1N5_rE6v2QknJBCsoPi5A8
-
 ```
 SELECT cpe.entity_id, value AS name FROM catalog_product_entity cpe
 INNER JOIN eav_attribute ea ON cpe.entity_type_id = ea.entity_type_id
@@ -149,3 +146,7 @@ Số lượng các lớp rất lớn, với các lớp có rất nhiều cá th�
 * Trong quá trình sản xuất, các lược đồ có xu hướng được kết hợp, bao gồm các phương pháp tiếp cận quan hệ thông thường, EAV hoặc kết hợp nếu thích hợp. Tuy nhiên, mô hình EAV yêu cầu giới thiệu siêu dữ liệu để thu thập dữ liệu mô hình logic cho EAV. Chúng tôi thấy rằng trong Magento, điều này được sử dụng rất hiệu quả khi các sản phẩm khác nhau sẽ có các thuộc tính rất khác nhau; một minh họa đẹp về nơi mà mô hình này có thể được áp dụng rất hiệu quả.
 
 Bài đăng này hy vọng đã cho bạn thấy mô hình EAV là gì và cách thức, và quan trọng hơn là khi nào, sử dụng nó!
+
+
+## Tài liệu tham khảo
+https://inviqa.com/blog/understanding-eav-data-model-and-when-use-it?fbclid=IwAR36u1-q2UWRfrVVN7g2QOIvi_47-58Lu-_io1N5_rE6v2QknJBCsoPi5A8
