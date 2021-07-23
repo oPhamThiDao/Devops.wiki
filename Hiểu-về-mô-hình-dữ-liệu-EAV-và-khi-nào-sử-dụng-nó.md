@@ -17,11 +17,11 @@ Trong bài viết này, mình sẽ giải thích về mô hình EAV và cách tr
 * Giá trị là giá trị của thuộc tính đó, ví dụ: sản phẩm có thể có giá thuộc tính là 9,99$. Ngoài ra, các giá trị có thể được tách biệt dựa trên kiểu dữ liệu, vì vậy sẽ có các bảng EAV riêng biệt cho string, integer, date, long text. Việc phân chia các loại được thực hiện để giúp hỗ trợ lập chỉ mục và cho phép cơ sở dữ liệu thực hiện kiểm tra xác thực loại nếu có thể.
 
 ## Sự thưa thớt của các thuộc tính
-Trong toán học và khoa học máy tính, nếu một đối tượng chỉ có một vài thuộc tính từ một số lớn tiềm năng, chúng ta gọi đó là 'ma trận thưa thớt'. Khi chúng ta nói về mô hình EAV, chúng ta sử dụng thuật ngữ 'thưa thớt' để mô tả các thuộc tính mà hầu hết không có giá trị.
+Trong toán học và khoa học máy tính, nếu một đối tượng chỉ có một vài thuộc tính từ một số lớn tiềm năng, mình sẽ gọi đó là 'sparse matrix - ma trận thưa thớt'. Khi nói về mô hình EAV, mình sử dụng thuật ngữ 'sparse - thưa thớt' để mô tả các thuộc tính mà hầu hết không có giá trị.
 
-Để minh họa điều này, chúng ta hãy xem một biên lai từ một siêu thị. Siêu thị có hàng nghìn sản phẩm trong kho, với những sản phẩm mới được giới thiệu hàng ngày và những sản phẩm khác bị rút khỏi bán.
+Để minh họa điều này, hãy xem một biên lai từ một siêu thị. Siêu thị có hàng nghìn sản phẩm trong kho, với những sản phẩm mới được giới thiệu hàng ngày và những sản phẩm khác bị rút khỏi bán.
 
-Khi một khách hàng mua năm sản phẩm, biên lai chỉ liệt kê chi tiết các mặt hàng đã thực sự mua - một sản phẩm trên mỗi hàng. Biên lai không liệt kê mọi sản phẩm trong cửa hàng mà khách hàng có thể đã mua, vì vậy chúng tôi nói rằng biên nhận của khách hàng rất thưa thớt.
+Khi một khách hàng mua năm sản phẩm, biên lai chỉ liệt kê chi tiết các mặt hàng đã thực sự mua - một sản phẩm trên mỗi hàng. Biên lai không liệt kê mọi sản phẩm trong cửa hàng mà khách hàng có thể đã mua, vì vậy có thể  nói rằng biên nhận của khách hàng rất thưa thớt.
 
 Theo thuật ngữ cơ sở dữ liệu, thực thể là biên lai bán hàng, với thông tin như id giao dịch, ngày và giờ, vị trí cửa hàng, v.v. Mỗi dòng chi tiết trong biên lai tương ứng với một bản ghi trong bảng dòng bán hàng và lưu trữ một thuộc tính cộng với một hoặc nhiều các giá trị.
 
@@ -31,9 +31,10 @@ Ví dụ trên minh họa sự thưa thớt của các thuộc tính (khách hà
 
 Mô hình hóa hàng là một kỹ thuật mô hình hóa dữ liệu tiêu chuẩn trong thiết kế cơ sở dữ liệu. Nó chỉ nên được sử dụng khi đáp ứng hai điều kiện sau:
 
-* dữ liệu cho một thực thể cụ thể là thưa thớt
-* dữ liệu dễ bị thay đổi
-* Mô hình hàng không phù hợp khi không tồn tại sự thưa thớt và không ổn định, trong trường hợp này nên sử dụng mô hình cột truyền thống.
+* Dữ liệu cho một thực thể cụ thể là thưa thớt
+* Dữ liệu dễ bị thay đổi
+
+Mô hình hàng không phù hợp khi không tồn tại sự thưa thớt và không ổn định, trong trường hợp này nên sử dụng mô hình cột truyền thống.
 
 
 ## Ví dụ về mô hình hàng
