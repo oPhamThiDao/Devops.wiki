@@ -93,6 +93,14 @@ Nói chung, các giá trị trống hoặc không áp dụng cho thực thể n�
 
 ## An EAV example
 
+Việc triển khai EAV đơn giản nhất có thể chỉ có ba bảng: entity, attribute và value. Ví dụ về thiết lập này được hiển thị ở đây:
+
+![](https://inviqa.com/sites/default/files/inline-images/image2_0.png)
+
+Tuy nhiên, trong quá trình triển khai như vậy, có thể sẽ mất thông tin siêu dữ liệu và tất cả các giá trị được lưu trữ dưới dạng varchar, bất kể kiểu dữ liệu của chúng là gì. Là một biến thể của cách tiếp cận này, chúng ta có thể thực hiện một cách khác là cách tiếp cận được định kiểu mạnh trong đó giá trị của kiểu dữ liệu đã cho được ghi lại trong một bảng cụ thể cho kiểu dữ liệu đó. Một lược đồ ví dụ được hiển thị bên dưới và bao gồm bộ nhớ siêu dữ liệu mà đã đề cập trước đó.
+
+![](https://inviqa.com/sites/default/files/inline-images/image3_0.png)
+
 ## How Magento uses the EAV model
 Trong cộng đồng mã nguồn mở và php, một trong những cách triển khai nổi tiếng nhất của mô hình EAV là trong Magento, nền tảng thương mại điện tử. Chúng ta hãy bắt đầu bằng cách xem qua lược đồ cơ sở dữ liệu Magento. Mặc dù điều này có vẻ phức tạp lúc đầu, nhưng chúng ta sẽ xem xét nó theo từng giai đoạn.
 
