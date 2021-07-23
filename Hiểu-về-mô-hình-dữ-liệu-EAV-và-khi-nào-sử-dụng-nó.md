@@ -4,17 +4,17 @@ Một tùy chọn là tạo một bảng với một cột đại diện cho t�
 
 Để giải quyết vấn đề trên, bạn có thể áp dụng mô hình EAV (Entity, Attribute, Value - Thực thể, Thuộc tính, Giá trị). Mô hình này còn được gọi dưới một số tên thay thế bao gồm mô hình 'object-attribute-value' và 'open schema'.
 
-Trong mô hình dữ liệu EAV, chỉ các giá trị không trống được lưu trữ trong cơ sở dữ liệu, trong đó mỗi cặp thuộc tính-giá trị (hoặc khóa-giá trị) mô tả một thuộc tính của một thực thể nhất định. Các bảng EAV thường được mô tả là 'dài và gầy' trong đó 'dài' đề cập đến nhiều hàng mô tả thực thể và 'gầy' đề cập đến số lượng nhỏ các cột được sử dụng.
+Trong mô hình dữ liệu EAV, chỉ các giá trị không trống được lưu trữ trong cơ sở dữ liệu, trong đó mỗi cặp attribute-value (hoặc key-value) mô tả một thuộc tính của một thực thể nhất định. Các bảng EAV thường được mô tả là 'long và skinny' trong đó 'long' đề cập đến nhiều hàng mô tả thực thể và 'skinny' đề cập đến số lượng nhỏ các cột được sử dụng.
 
-Trong bài viết này, chúng ta sẽ khám phá mô hình EAV và cách triển khai của nó, đồng thời hiển thị các ứng dụng trong thế giới thực - bao gồm cả việc xem xét cách Magento sử dụng mô hình này.
+Trong bài viết này, mình sẽ giải thích về mô hình EAV và cách triển khai của nó, đồng thời hiển thị các ứng dụng trong thế giới thực - bao gồm cả việc xem xét cách Magento sử dụng mô hình này.
 
-Đầu tiên một số ghi chú nhanh ...
+Đầu tiên hãy xem qua các lưu ý của EAV:
 
-Các thuộc tính đối tượng được lưu trữ trong một bảng có ba cột: thực thể, thuộc tính và giá trị. Đối tượng đại diện cho mục dữ liệu đang được mô tả, chẳng hạn như một sản phẩm hoặc một chiếc ô tô.
+* Các thuộc tính đối tượng được lưu trữ trong một bảng có ba cột: thực thể, thuộc tính và giá trị. Đối tượng đại diện cho mục dữ liệu đang được mô tả, chẳng hạn như một sản phẩm hoặc một chiếc ô tô.
 
-Thuộc tính đại diện cho dữ liệu mô tả một thực thể, chẳng hạn như một sản phẩm sẽ có giá, trọng lượng và nhiều đặc điểm khác.
+* Thuộc tính đại diện cho dữ liệu mô tả một thực thể, chẳng hạn như một sản phẩm sẽ có giá, trọng lượng và nhiều đặc điểm khác.
 
-Giá trị là giá trị của thuộc tính đó, ví dụ: sản phẩm của chúng tôi có thể có giá thuộc tính là 9,99 bảng Anh. Ngoài ra, các giá trị có thể được tách biệt dựa trên kiểu dữ liệu, vì vậy sẽ có các bảng EAV riêng biệt cho chuỗi, số nguyên, ngày tháng và văn bản dài. Việc phân chia các loại được thực hiện để giúp hỗ trợ lập chỉ mục và cho phép cơ sở dữ liệu thực hiện kiểm tra xác thực loại nếu có thể.
+* Giá trị là giá trị của thuộc tính đó, ví dụ: sản phẩm có thể có giá thuộc tính là 9,99$. Ngoài ra, các giá trị có thể được tách biệt dựa trên kiểu dữ liệu, vì vậy sẽ có các bảng EAV riêng biệt cho string, integer, date, long text. Việc phân chia các loại được thực hiện để giúp hỗ trợ lập chỉ mục và cho phép cơ sở dữ liệu thực hiện kiểm tra xác thực loại nếu có thể.
 
 ## Sự thưa thớt của các thuộc tính
 Trong toán học và khoa học máy tính, nếu một đối tượng chỉ có một vài thuộc tính từ một số lớn tiềm năng, chúng ta gọi đó là 'ma trận thưa thớt'. Khi chúng ta nói về mô hình EAV, chúng ta sử dụng thuật ngữ 'thưa thớt' để mô tả các thuộc tính mà hầu hết không có giá trị.
