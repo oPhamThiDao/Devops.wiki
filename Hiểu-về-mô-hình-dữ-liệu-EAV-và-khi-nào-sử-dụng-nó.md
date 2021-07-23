@@ -61,20 +61,28 @@ Có thể khó để chọn cách tiếp cận tốt nhất cho dữ liệu mô 
 
 * Trường hợp có các danh mục được phân loại là kết hợp, nghĩa là một số thuộc tính của lớp không phải là phụ tùng và các thuộc tính khác rất thưa thớt. Trong tình huống này, các thuộc tính không thưa thớt được lưu trữ trong bảng thông thường, trong khi các thuộc tính thưa thớt được lưu trữ ở định dạng EAV hoặc theo mô hình hàng. Các lớp thường gặp trong ứng dụng cơ sở dữ liệu kinh doanh, trong đó mô tả sản phẩm phụ thuộc vào danh mục sản phẩm, nhưng tất cả các sản phẩm sẽ chia sẻ các thuộc tính như đơn vị đóng gói và giá mỗi mặt hàng. Lưu ý rằng nếu chỉ có một hoặc hai lớp kết hợp, thiết kế EAV có thể không đáng giá.
 
-## Representing entities, attributes and values
-Thực thể đại diện
+## Representing entities, attributes và values
+
+**Representing Entities**
+
 Thực thể có thể là bất kỳ mặt hàng nào, cho đến nay chúng ta đã thấy các ví dụ trong đó thực thể là một sự kiện bán hàng, một người bán và một sản phẩm. Các thực thể trong EAV được quản lý thông qua bảng Đối tượng nắm bắt các thông tin chung về từng mục, chẳng hạn như tên, mô tả, v.v. Bảng Đối tượng phải có mã định danh duy nhất cho mỗi thực thể và mã này thường được tạo tự động. Sau đó, mã định danh được sử dụng trên cơ sở dữ liệu như một khóa ngoại.
 
 Sử dụng mô hình EAV không ngăn chúng tôi sử dụng các bảng thông thường để nắm bắt các chi tiết bổ sung cho các đối tượng riêng lẻ. Người ta thường sử dụng các phương pháp tiếp cận mô hình hóa cơ sở dữ liệu quan hệ truyền thống và mô hình hóa EAV trong cùng một lược đồ cơ sở dữ liệu.
 
-Đại diện các thuộc tính
+**Representing Attributes**
+
 Các thuộc tính được lưu trữ trong một bảng thuộc tính chuyên dụng. Khóa chính của bảng này được sử dụng làm tham chiếu trên cơ sở dữ liệu. Bảng thuộc tính thường được bổ sung với nhiều bảng siêu dữ liệu mô tả chi tiết hơn một thuộc tính. Thông tin siêu dữ liệu này thường được sử dụng để tự động tạo giao diện người dùng để duyệt và chỉnh sửa dữ liệu. Các bảng siêu dữ liệu có thể chứa một số loại thông tin sau:
 
-Xác thực: Siêu dữ liệu xác thực bao gồm kiểu dữ liệu của một thuộc tính, giá trị mặc định, giới hạn một số giá trị có thể có và liệu giá trị có thể rỗng hay không.
-Trình bày: Xác định cách thuộc tính được trình bày cho người dùng, cho dù đó là vùng văn bản, trình đơn thả xuống hay tập hợp các nút radio / hộp kiểm.
-Phân nhóm: Các thuộc tính chủ yếu được trình bày theo nhóm cho người dùng. Siêu dữ liệu nhóm xác định thứ tự hiển thị thuộc tính, số lượng thuộc tính được trình bày và loại phông chữ hoặc màu sắc được sử dụng.
-> Phạm vi giá trị bình thường: Trong một số trường hợp, phạm vi giá trị bình thường cũng được lưu trữ. Chúng có thể khác nhau tùy theo giới tính, độ tuổi, v.v.
-Đại diện cho các giá trị
+* Validation: Siêu dữ liệu xác thực bao gồm kiểu dữ liệu của một thuộc tính, giá trị mặc định, giới hạn một số giá trị có thể có và liệu giá trị có thể rỗng hay không.
+
+* Presentation: Xác định cách thuộc tính được trình bày cho người dùng, cho dù đó là vùng văn bản, trình đơn thả xuống hay tập hợp các radio button radio hay check boxes.
+
+* Grouping: Các thuộc tính chủ yếu được trình bày theo nhóm cho người dùng. Siêu dữ liệu nhóm xác định thứ tự hiển thị thuộc tính, số lượng thuộc tính được trình bày và loại phông chữ hoặc màu sắc được sử dụng.
+
+* Range of normal values: Trong một số trường hợp, phạm vi giá trị bình thường cũng được lưu trữ. Chúng có thể khác nhau tùy theo giới tính, độ tuổi, v.v.
+
+**Representing Values**
+
 Giải pháp đơn giản nhất để biểu diễn dữ liệu trong mô hình EAV là lưu trữ nó dưới dạng chuỗi. Tuy nhiên, cách tiếp cận này tương đối kém hiệu quả vì nó yêu cầu chuyển đổi kiểu dữ liệu khi thực hiện bất kỳ điều gì với các giá trị. Ngoài ra, các chỉ mục trên các giá trị được lưu trữ dưới dạng chuỗi không cho phép tìm kiếm phạm vi được tối ưu hóa cho các loại ngày và số; đây là một vấn đề phổ biến khi làm việc với dữ liệu cặp khóa-giá trị của các kiểu dữ liệu hỗn hợp.
 
 Để cải thiện tình trạng này, mô hình EAV sử dụng các bảng riêng biệt cho từng loại dữ liệu. Siêu dữ liệu thuộc tính xác định loại dữ liệu chính xác và sau đó là bảng EAV nơi dữ liệu được lưu trữ. Cách tiếp cận này hiệu quả hơn nhiều vì nó cho phép lưu siêu dữ liệu vào bộ nhớ đệm cho một tập hợp các thuộc tính nhất định trong một biểu mẫu trước khi truy cập dữ liệu.
