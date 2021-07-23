@@ -1,8 +1,8 @@
 Một vấn đề mà nhiều nhà phát triển gặp phải khi xác định và phân tích các yêu cầu dữ liệu là tình huống mà một số thuộc tính khác nhau có thể được sử dụng để mô tả một đối tượng, nhưng chỉ có một số thuộc tính thực sự áp dụng cho từng đối tượng.
 
-Một tùy chọn là tạo một bảng với một cột đại diện cho từng thuộc tính; điều này phù hợp với các đối tượng có một số thuộc tính cố định, trong đó tất cả hoặc hầu hết các thuộc tính đều có giá trị cho hầu hết các đối tượng. Tuy nhiên, trong trường hợp của chúng tôi, chúng tôi sẽ kết thúc với các bản ghi trong đó phần lớn các cột sẽ trống vì các thuộc tính có thể không xác định hoặc không thể áp dụng được.
+Một tùy chọn là tạo một bảng với một cột đại diện cho từng thuộc tính; điều này phù hợp với các đối tượng có một số thuộc tính cố định, trong đó tất cả hoặc hầu hết các thuộc tính đều có giá trị cho hầu hết các đối tượng. Tuy nhiên, trong trường hợp mình đưa ra ban đầu, nó sẽ kết thúc với các bản ghi trong đó phần lớn các cột sẽ trống vì các thuộc tính có thể không xác định hoặc không thể áp dụng được.
 
-Để giải quyết vấn đề trên, bạn có thể áp dụng mô hình EAV (Thực thể, Thuộc tính, Giá trị). Mô hình này còn được gọi dưới một số tên thay thế bao gồm mô hình 'đối tượng-thuộc tính-giá trị' và 'lược đồ mở'.
+Để giải quyết vấn đề trên, bạn có thể áp dụng mô hình EAV (Entity, Attribute, Value - Thực thể, Thuộc tính, Giá trị). Mô hình này còn được gọi dưới một số tên thay thế bao gồm mô hình 'object-attribute-value' và 'open schema'.
 
 Trong mô hình dữ liệu EAV, chỉ các giá trị không trống được lưu trữ trong cơ sở dữ liệu, trong đó mỗi cặp thuộc tính-giá trị (hoặc khóa-giá trị) mô tả một thuộc tính của một thực thể nhất định. Các bảng EAV thường được mô tả là 'dài và gầy' trong đó 'dài' đề cập đến nhiều hàng mô tả thực thể và 'gầy' đề cập đến số lượng nhỏ các cột được sử dụng.
 
