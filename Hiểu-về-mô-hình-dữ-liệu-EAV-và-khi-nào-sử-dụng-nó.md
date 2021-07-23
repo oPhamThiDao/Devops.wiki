@@ -37,14 +37,16 @@ Mô hình hóa hàng là một kỹ thuật mô hình hóa dữ liệu tiêu chu
 Mô hình hàng không phù hợp khi không tồn tại sự thưa thớt và không ổn định, trong trường hợp này nên sử dụng mô hình cột truyền thống.
 
 
-## Ví dụ về mô hình hàng
+## Ví dụ về row modelling
 Trong ví dụ này, chúng ta có ba thực thể: Sản phẩm, Khách hàng và Hóa đơn. Cả Sản phẩm và Khách hàng đều là bảng quan hệ tiêu chuẩn.
 
 Như đã đề cập trước đó trong bài viết này, có hai điều kiện cần được đáp ứng để mô hình hàng trở thành một lựa chọn tốt; dữ liệu cho một thực thể cụ thể là thưa thớt và nó dễ bị thay đổi
 
-Chúng tôi biết rằng các sản phẩm liên tục biến động với việc mới được giới thiệu và cũ bị thu hồi. Đồng thời, bảng hóa đơn không thể có một cột cho từng sản phẩm vì điều này sẽ không thực tế.
+Biết rằng các sản phẩm liên tục biến động với việc mới được giới thiệu và cũ bị thu hồi. Đồng thời, bảng hóa đơn không thể có một cột cho từng sản phẩm vì điều này sẽ không thực tế.
 
 Bảng hóa đơn bao gồm các thông tin chính về sự kiện bán hàng; khách hàng, ngày giờ và id hóa đơn. Sau đó, mỗi hóa đơn được mô tả bằng các hàng được ghi trong bảng bill_lines. Mỗi hàng chỉ định sản phẩm nào đã được mua, giá mỗi đơn vị và số lượng.
+
+![](https://inviqa.com/sites/default/files/inline-images/image1_0.png)
 
 ## EAV vs row modelling
 Thiết kế Thực thể-Thuộc tính-Giá trị là sự tổng quát hóa của mô hình hóa hàng. Nó có nghĩa là tất cả các loại dữ kiện được ghi lại trong một bảng duy nhất trên toàn bộ cơ sở dữ liệu, trong đó một bảng được mô hình hóa theo hàng là đồng nhất về các dữ kiện mà nó mô tả. Hơn nữa, kiểu dữ liệu của cột giá trị trong bảng được mô hình hóa theo hàng được xác định trước, trong khi trong bảng EAV, kiểu dữ liệu của giá trị phụ thuộc vào thuộc tính được ghi trong một hàng cụ thể.
