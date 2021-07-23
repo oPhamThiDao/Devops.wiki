@@ -158,14 +158,14 @@ Một hạn chế khác của EAV là thực tế là chúng ta cần thêm logi
 Cuối cùng, việc hiểu mô hình EAV đòi hỏi thời gian. Nó có một đường cong học tập xác định, vì vậy các nhà phát triển cơ sở có thể gặp khó khăn khi làm việc với mô hình này, trước khi họ có thể thực sự hiểu khái niệm.
 
 ## Conclusion
-Giá trị thuộc tính thực thể nên được xem xét nếu các điều kiện sau được đáp ứng:
+Nên xem xét các điều kiện sau để áp dụng Entity Attribute Value cho ứng dụng của bạn:
 
 * Dữ liệu thưa thớt và không đồng nhất, với nhiều thuộc tính có thể áp dụng cho một thực thể và các thuộc tính mới thường được đưa vào.
 Số lượng các lớp rất lớn, với các lớp có rất nhiều cá thể, ngay cả khi các thuộc tính không thưa thớt.
 
 * Có rất nhiều lớp lai, sở hữu cả thuộc tính thưa thớt và không thưa thớt. Thông thường, không phải tất cả các lớp trong dữ liệu sẽ đáp ứng các yêu cầu đối với mô hình EAV.
 
-* Trong quá trình sản xuất, các lược đồ có xu hướng được kết hợp, bao gồm các phương pháp tiếp cận quan hệ thông thường, EAV hoặc kết hợp nếu thích hợp. Tuy nhiên, mô hình EAV yêu cầu giới thiệu siêu dữ liệu để thu thập dữ liệu mô hình logic cho EAV. Chúng tôi thấy rằng trong Magento, điều này được sử dụng rất hiệu quả khi các sản phẩm khác nhau sẽ có các thuộc tính rất khác nhau; một minh họa đẹp về nơi mà mô hình này có thể được áp dụng rất hiệu quả.
+* Trong quá trình sản xuất, các lược đồ có xu hướng được kết hợp, bao gồm các phương pháp tiếp cận quan hệ thông thường, EAV hoặc kết hợp nếu thích hợp. Tuy nhiên, mô hình EAV yêu cầu giới thiệu siêu dữ liệu để thu thập dữ liệu mô hình logic cho EAV. Mình thấy rằng trong Magento, điều này được sử dụng rất hiệu quả khi các sản phẩm khác nhau sẽ có các thuộc tính rất khác nhau; một minh họa đẹp về nơi mà mô hình này có thể được áp dụng rất hiệu quả.
 
 Bài đăng này hy vọng đã cho bạn thấy mô hình EAV là gì và cách thức, và quan trọng hơn là khi nào, sử dụng nó!
 
