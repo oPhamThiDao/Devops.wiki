@@ -49,14 +49,17 @@ Bảng hóa đơn bao gồm các thông tin chính về sự kiện bán hàng; 
 ![](https://inviqa.com/sites/default/files/inline-images/image1_0.png)
 
 ## EAV vs row modelling
-Thiết kế Thực thể-Thuộc tính-Giá trị là sự tổng quát hóa của mô hình hóa hàng. Nó có nghĩa là tất cả các loại dữ kiện được ghi lại trong một bảng duy nhất trên toàn bộ cơ sở dữ liệu, trong đó một bảng được mô hình hóa theo hàng là đồng nhất về các dữ kiện mà nó mô tả. Hơn nữa, kiểu dữ liệu của cột giá trị trong bảng được mô hình hóa theo hàng được xác định trước, trong khi trong bảng EAV, kiểu dữ liệu của giá trị phụ thuộc vào thuộc tính được ghi trong một hàng cụ thể.
+Thiết kế Entity-Attribute-Value là sự tổng quát hóa của mô hình hóa hàng. Nó có nghĩa là tất cả các loại dữ kiện được ghi lại trong một bảng duy nhất trên toàn bộ cơ sở dữ liệu, trong đó một bảng được mô hình hóa theo hàng là đồng nhất về các dữ kiện mà nó mô tả. Hơn nữa, kiểu dữ liệu của cột giá trị trong bảng được mô hình hóa theo hàng được xác định trước, trong khi trong bảng EAV, kiểu dữ liệu của giá trị phụ thuộc vào thuộc tính được ghi trong một hàng cụ thể.
 
 Có thể khó để chọn cách tiếp cận tốt nhất cho dữ liệu mô hình hóa, nhưng như một hướng dẫn, bạn sẽ cân nhắc việc lập mô hình EAV trên mô hình hàng khi:
 
-Các thuộc tính riêng lẻ khác nhau về kiểu dữ liệu được ghi (Có / Không, giá trị số, chuỗi). Nó làm cho việc lưu trữ các giá trị thuộc tính trong một bảng trở nên khó khăn khi sử dụng mô hình hàng.
-Nhiều danh mục dữ liệu cần được thể hiện và số lượng của chúng có thể dao động. Đồng thời các danh mục có số lượng trường hợp rất nhỏ, ngay cả khi các thuộc tính không thưa thớt. Sử dụng mô hình thông thường trong trường hợp như vậy có nghĩa là hàng trăm bảng với rất ít hàng.
-Trong một số loại môi trường nhất định, nơi các danh mục / lớp cần được tạo nhanh chóng và một số lớp thường bị loại bỏ trong các chu kỳ tạo mẫu tiếp theo.
-Trường hợp có các danh mục được phân loại là kết hợp, nghĩa là một số thuộc tính của lớp không phải là phụ tùng và các thuộc tính khác rất thưa thớt. Trong tình huống này, các thuộc tính không thưa thớt được lưu trữ trong bảng thông thường, trong khi các thuộc tính thưa thớt được lưu trữ ở định dạng EAV hoặc theo mô hình hàng. Các lớp thường gặp trong ứng dụng cơ sở dữ liệu kinh doanh, trong đó mô tả sản phẩm phụ thuộc vào danh mục sản phẩm, nhưng tất cả các sản phẩm sẽ chia sẻ các thuộc tính như đơn vị đóng gói và giá mỗi mặt hàng. Lưu ý rằng nếu chỉ có một hoặc hai lớp kết hợp, thiết kế EAV có thể không đáng giá.
+* Các thuộc tính riêng lẻ khác nhau về kiểu dữ liệu được ghi (Có / Không, giá trị số, chuỗi). Nó làm cho việc lưu trữ các giá trị thuộc tính trong một bảng trở nên khó khăn khi sử dụng mô hình hàng.
+
+* Nhiều danh mục dữ liệu cần được thể hiện và số lượng của chúng có thể dao động. Đồng thời các danh mục có số lượng trường hợp rất nhỏ, ngay cả khi các thuộc tính không thưa thớt. Sử dụng mô hình thông thường trong trường hợp như vậy có nghĩa là hàng trăm bảng với rất ít hàng.
+
+* Trong một số loại môi trường nhất định, nơi các danh mục/lớp cần được tạo nhanh chóng và một số lớp thường bị loại bỏ trong các chu kỳ tạo mẫu tiếp theo.
+
+* Trường hợp có các danh mục được phân loại là kết hợp, nghĩa là một số thuộc tính của lớp không phải là phụ tùng và các thuộc tính khác rất thưa thớt. Trong tình huống này, các thuộc tính không thưa thớt được lưu trữ trong bảng thông thường, trong khi các thuộc tính thưa thớt được lưu trữ ở định dạng EAV hoặc theo mô hình hàng. Các lớp thường gặp trong ứng dụng cơ sở dữ liệu kinh doanh, trong đó mô tả sản phẩm phụ thuộc vào danh mục sản phẩm, nhưng tất cả các sản phẩm sẽ chia sẻ các thuộc tính như đơn vị đóng gói và giá mỗi mặt hàng. Lưu ý rằng nếu chỉ có một hoặc hai lớp kết hợp, thiết kế EAV có thể không đáng giá.
 
 ## Representing entities, attributes and values
 Thực thể đại diện
